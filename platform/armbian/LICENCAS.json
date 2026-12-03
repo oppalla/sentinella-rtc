@@ -1,0 +1,96 @@
+{
+  "aguardar-nvr.py": {
+    "license": "MIT",
+    "notice": "LICENSE",
+    "origin": "SENTINELLA RTC contributors"
+  },
+  "config.example.json": {
+    "license": "MIT",
+    "notice": "LICENSE",
+    "origin": "SENTINELLA RTC contributors"
+  },
+  "executar-com-credencial.py": {
+    "license": "MIT",
+    "notice": "LICENSE",
+    "origin": "SENTINELLA RTC contributors"
+  },
+  "gerenciar.py": {
+    "license": "MIT",
+    "notice": "LICENSE",
+    "origin": "SENTINELLA RTC contributors"
+  },
+  "guard.service.in": {
+    "license": "MIT",
+    "notice": "LICENSE",
+    "origin": "SENTINELLA RTC contributors"
+  },
+  "LEIA-ME.md": {
+    "license": "MIT",
+    "notice": "LICENSE",
+    "origin": "SENTINELLA RTC contributors"
+  },
+  "LICENCAS.json": {
+    "license": "MIT",
+    "notice": "LICENSE",
+    "origin": "SENTINELLA RTC contributors"
+  },
+  "LICENSE": {
+    "license": "MIT",
+    "notice": "LICENSE",
+    "origin": "SENTINELLA RTC contributors"
+  },
+  "proteger-viewer.py": {
+    "license": "MIT",
+    "notice": "LICENSE",
+    "origin": "SENTINELLA RTC contributors"
+  },
+  "recovery.service.in": {
+    "license": "MIT",
+    "notice": "LICENSE",
+    "origin": "SENTINELLA RTC contributors"
+  },
+  "recovery.timer.in": {
+    "license": "MIT",
+    "notice": "LICENSE",
+    "origin": "SENTINELLA RTC contributors"
+  },
+  "recuperar-automatico.py": {
+    "license": "MIT",
+    "notice": "LICENSE",
+    "origin": "SENTINELLA RTC contributors"
+  },
+  "settings.py": {
+    "license": "MIT",
+    "notice": "LICENSE",
+    "origin": "SENTINELLA RTC contributors"
+  },
+  "TESTES.json": {
+    "license": "MIT",
+    "notice": "LICENSE",
+    "origin": "SENTINELLA RTC contributors"
+  },
+  "test_local.py": {
+    "license": "MIT",
+    "notice": "LICENSE",
+    "origin": "SENTINELLA RTC contributors"
+  },
+  "viewer.service.in": {
+    "license": "MIT",
+    "notice": "LICENSE",
+    "origin": "SENTINELLA RTC contributors"
+  },
+  "integracao_nvr/progresso_nvr.py": {
+    "license": "MIT",
+    "notice": "LICENSE",
+    "origin": "SENTINELLA RTC contributors"
+  },
+  "LICENSE-go2rtc.txt": {
+    "license": "MIT",
+    "origin": "Alexey Vasilyev / go2rtc",
+    "scope": "motor externo fornecido pela coordenacao"
+  },
+  "LICENCAS-DEPENDENCIAS.txt": {
+    "license": "Multiplas conforme avisos",
+    "scope": "SDKGo e dependencias dos binarios; preservar avisos upstream"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "cameras": [
+    {"id":"CAM01","name":"Camera 1","host":"","port":34567,"prelogin":false},
+    {"id":"CAM02","name":"Camera 2","host":"","port":34567,"prelogin":false},
+    {"id":"CAM03","name":"Camera 3","host":"","port":34567,"prelogin":false},
+    {"id":"CAM04","name":"Camera 4","host":"","port":34567,"prelogin":true},
+    {"id":"CAM05","name":"Camera 5","host":"","port":34567,"prelogin":true}
+  ]
+}

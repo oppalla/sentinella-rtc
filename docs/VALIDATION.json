@@ -1,0 +1,27 @@
+{
+  "distribution": "0.6.3-audit.1",
+  "purpose": "Private source review before any public release",
+  "scope": "Local compilation, synthetic loopback tests and source privacy checks. No installation on another device is required for the privacy audit.",
+  "toolchain": "go1.27.2",
+  "windowsGoChecksIncludingSubtests": 47,
+  "portFixtureGoChecksIncludingSubtests": 52,
+  "browserNeutralIdentityChecks": 39,
+  "browserJavascriptExceptions": 0,
+  "browserScope": "Synthetic H264/PCMA and virtual microphone. Later Windows wording-only error-message neutralization was recompiled and covered by Go tests.",
+  "launcherChecks": 6,
+  "archiveChecks": 5,
+  "armBinariesCrossCompiled": true,
+  "armRuntimeOrSystemdInstallationExecuted": false,
+  "independentPrivacyAudit": "PENDING",
+  "publicReleaseAuthorized": false,
+  "installationCredentialsIncluded": false,
+  "personalDeploymentProvenanceIncluded": false,
+  "operationalMediaIncluded": false,
+  "privateSourceComparison": "Passed local comparison with operator identifiers kept outside the repository; actual terms not included.",
+  "limits": [
+    "Privacy checks are heuristic and require independent file/history review",
+    "Tests do not certify arbitrary firmware, physical PTZ/audio, hardware boot or sustained multi-client capacity",
+    "A separately installed Go SDK and explicitly provided module cache were used; an empty-cache machine was not validated",
+    "Upstream attribution, public protocol constants and synthetic fixtures remain and must be classified by the auditor"
+  ]
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "module": "github.com/eclipse/paho.mqtt.golang",
+    "version": "v1.5.1",
+    "licenseFiles": [
+      "LICENSE",
+      "NOTICE.md"
+    ]
+  },
+  {
+    "module": "github.com/expr-lang/expr",
+    "version": "v1.17.7",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/google/uuid",
+    "version": "v1.6.0",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/gorilla/websocket",
+    "version": "v1.5.3",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/mattn/go-colorable",
+    "version": "v0.1.14",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/mattn/go-isatty",
+    "version": "v0.0.20",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/miekg/dns",
+    "version": "v1.1.70",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/pion/datachannel",
+    "version": "v1.6.0",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/pion/dtls/v3",
+    "version": "v3.0.10",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/pion/ice/v4",
+    "version": "v4.2.0",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/pion/interceptor",
+    "version": "v0.1.43",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/pion/logging",
+    "version": "v0.2.4",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/pion/mdns/v2",
+    "version": "v2.1.0",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/pion/randutil",
+    "version": "v0.1.0",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/pion/rtcp",
+    "version": "v1.2.16",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/pion/rtp",
+    "version": "v1.10.0",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/pion/sctp",
+    "version": "v1.9.2",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/pion/sdp/v3",
+    "version": "v3.0.17",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/pion/srtp/v3",
+    "version": "v3.0.10",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/pion/stun/v3",
+    "version": "v3.1.1",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/pion/transport/v4",
+    "version": "v4.0.1",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/pion/turn/v4",
+    "version": "v4.1.4",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/pion/webrtc/v4",
+    "version": "v4.2.3",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/rs/zerolog",
+    "version": "v1.34.0",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/sigurn/crc16",
+    "version": "v0.0.0-20240131213347-83fcde1e29d1",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/sigurn/crc8",
+    "version": "v0.0.0-20220107193325-2243fe600f9f",
+    "licenseFiles": [
+      "LICENSE.md"
+    ]
+  },
+  {
+    "module": "github.com/tadglines/go-pkgs",
+    "version": "v0.0.0-20210623144937-b983b20f54f9",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/wlynxg/anet",
+    "version": "v0.0.5",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "golang.org/x/crypto",
+    "version": "v0.47.0",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "golang.org/x/net",
+    "version": "v0.49.0",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "golang.org/x/sync",
+    "version": "v0.19.0",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "golang.org/x/sys",
+    "version": "v0.40.0",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "golang.org/x/time",
+    "version": "v0.14.0",
+    "licenseFiles": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "gopkg.in/yaml.v3",
+    "version": "v3.0.1",
+    "licenseFiles": [
+      "LICENSE",
+      "NOTICE"
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "exceptions": [
+    {
+      "file": "src/engine/internal/xiaomi/xiaomi.go",
+      "line": 214,
+      "rule": "PERSONAL_PATH",
+      "lineSHA256": "51b1da871eb7b1a4725bd156befae1142e525660a2ff26e2fd1a3b1e62648291",
+      "reason": "Public upstream Xiaomi HTTP API route, not a local home directory. Exact line only."
+    }
+  ]
+}

@@ -1,0 +1,2876 @@
+{
+  "purpose": "Initial selected source inventory for independent review",
+  "excludes": [
+    ".git",
+    "out",
+    "runtime state",
+    "media"
+  ],
+  "files": [
+    {
+      "file": ".gitattributes",
+      "bytes": 85,
+      "sha256": "1E6692876C5E27D24E7A3C48387573CB97D6E8E1740065DA38AFBFE97C036F57"
+    },
+    {
+      "file": ".github/pull_request_template.md",
+      "bytes": 343,
+      "sha256": "67E7C5C3C273D98E844588E7E43E68170E468F238B5413A13DA25233DBBF653E"
+    },
+    {
+      "file": ".gitignore",
+      "bytes": 225,
+      "sha256": "FBE51DB8FE6405052C2CA5B64095EEDAB5824E9327FDD3B2388A5B5BE1A9751F"
+    },
+    {
+      "file": "AGENTS.md",
+      "bytes": 1939,
+      "sha256": "072A1DF029863D53809183ABE724DE9DCF2693DAEB7992E46BFBF9689DEAA387"
+    },
+    {
+      "file": "CONTRIBUTING.md",
+      "bytes": 831,
+      "sha256": "A032C1A513E409FC98996FA9BB25A96A70C22118A2C680F0E64E40CC830DA1E0"
+    },
+    {
+      "file": "DEPENDENCIES.json",
+      "bytes": 4179,
+      "sha256": "8332979C4CBAECAC7789FA2B999A44EFED738C6477147635E9153D5D6B2035CC"
+    },
+    {
+      "file": "LICENSE",
+      "bytes": 1084,
+      "sha256": "1266B912985EBEAFA430E6EA393E2D574677890DFD9520F1C065C0C300ED23E8"
+    },
+    {
+      "file": "README.md",
+      "bytes": 3564,
+      "sha256": "D8BC95CC53D0DB7CE7FA7518EE76CEEC80671D4C82B2EB0F6A4C0505274659F6"
+    },
+    {
+      "file": "SECURITY.md",
+      "bytes": 855,
+      "sha256": "352235BD83CA2401B87FB60F8E08833041E45563A4C7ACA2F055B90781ECE7E2"
+    },
+    {
+      "file": "THIRD-PARTY-NOTICES.txt",
+      "bytes": 61041,
+      "sha256": "5C076FB9DA43050CED95F101C551CF754C139922426615C57E05CAE04AE03C3B"
+    },
+    {
+      "file": "docs/AUDIT-EXCEPTIONS.json",
+      "bytes": 4274,
+      "sha256": "0D263C878698F99E70D4F420AE8F1C29258F092AF1723EB58778525E6DC34C9C"
+    },
+    {
+      "file": "docs/AUDITOR-PROMPT.md",
+      "bytes": 1373,
+      "sha256": "7C07CFC6928EB507B1E1C06CDA2ED330D6DCAFF9ECB8D23D961E528A0E49DBA3"
+    },
+    {
+      "file": "docs/BUILD.md",
+      "bytes": 2910,
+      "sha256": "ED23DDB358B48851F4308266EC8EF71D588AFC6320FFB6970A477B9E5B201D0A"
+    },
+    {
+      "file": "docs/PRIVACY-AUDIT.md",
+      "bytes": 3676,
+      "sha256": "E815A71BA4AC29C4F8703F351C6E1CFCC55A0C64C1F17EF555A1645C4E403701"
+    },
+    {
+      "file": "docs/PRIVACY-EXCEPTIONS.json",
+      "bytes": 332,
+      "sha256": "8D7D9272ACDDCA7E781634AC738A429B1D8BC4C36B551A91075A3E0FF0A78532"
+    },
+    {
+      "file": "docs/VALIDATION.json",
+      "bytes": 1547,
+      "sha256": "DED85A92E81AC1342E4DD24A63AAAA49DC10603874F54BE0682FBACFCF86C47D"
+    },
+    {
+      "file": "docs/WINDOWS.md",
+      "bytes": 4184,
+      "sha256": "945650343213CA5D819AE75B4690043E19E826974BD6BBB54AB9852FD3207AD1"
+    },
+    {
+      "file": "licenses/Go.txt",
+      "bytes": 1453,
+      "sha256": "911F8F5782931320F5B8D1160A76365B83AEA6447EE6C04FA6D5591467DB9DAD"
+    },
+    {
+      "file": "licenses/go2rtc-MIT.txt",
+      "bytes": 1068,
+      "sha256": "B0DCF4855AF5A72B4DFBD9117C207B330F4CC35658576A0B5351D6E2BECAC546"
+    },
+    {
+      "file": "platform/NTP-LOCAL-E-OPERACAO-SEM-WAN.md",
+      "bytes": 3134,
+      "sha256": "38700050C97F1B6B1ADA25C0184DDCAB2D876EC81A8B3A8110724B4591C968E6"
+    },
+    {
+      "file": "platform/armbian/LEIA-ME.md",
+      "bytes": 9325,
+      "sha256": "D6A327165B6731251AC4B2018DB4D3F338C4B8A658C26A0FF7EDEE658401B74B"
+    },
+    {
+      "file": "platform/armbian/LICENCAS-DEPENDENCIAS.txt",
+      "bytes": 62680,
+      "sha256": "0BD2998E137BBA9303D8A17FCCAF98814D650F7C57B725C9A7E33752E11DC286"
+    },
+    {
+      "file": "platform/armbian/LICENCAS.json",
+      "bytes": 2358,
+      "sha256": "E91054DDC7F7F8AFEFD9B666DD0C4CD9E93682F576C38B4450E4A1782F511DC7"
+    },
+    {
+      "file": "platform/armbian/LICENSE",
+      "bytes": 1105,
+      "sha256": "4CC559ED39963988D9543C73A9B19A0655A8E73484FF6E7E7B602C070171C829"
+    },
+    {
+      "file": "platform/armbian/LICENSE-go2rtc.txt",
+      "bytes": 1068,
+      "sha256": "B0DCF4855AF5A72B4DFBD9117C207B330F4CC35658576A0B5351D6E2BECAC546"
+    },
+    {
+      "file": "platform/armbian/README.md",
+      "bytes": 1704,
+      "sha256": "CD30D8C99ECF24C0E86C0B04907CDE2CB08A5262F180132126A814A14DF0A499"
+    },
+    {
+      "file": "platform/armbian/aguardar-nvr.py",
+      "bytes": 1680,
+      "sha256": "D2604522774E64A2289CA13D5D647107EF361245128921F8D986948CEC354399"
+    },
+    {
+      "file": "platform/armbian/config.example.json",
+      "bytes": 1223,
+      "sha256": "0F61F132ACC129BC66D7D4760DFA8736D6DD671A6C6953952A3B92B175DF4A13"
+    },
+    {
+      "file": "platform/armbian/executar-com-credencial.py",
+      "bytes": 3448,
+      "sha256": "95BD6E273F09AC11B47B5C2DEAF25379678C112DB3A7B119D9403B05F1DFC5E1"
+    },
+    {
+      "file": "platform/armbian/gerenciar.py",
+      "bytes": 14605,
+      "sha256": "7F7FCFF78423284C7AD0485D172F2852DCFDD61D6BAB9C88D4F53FCE7133081E"
+    },
+    {
+      "file": "platform/armbian/guard.service.in",
+      "bytes": 927,
+      "sha256": "5EAE7BBC4F33AAA459AB2F60E32EC95744E11F4A3410BB285AD0C0B922A2F7FD"
+    },
+    {
+      "file": "platform/armbian/integracao_nvr/progresso_nvr.py",
+      "bytes": 1253,
+      "sha256": "BC18BDD03FF3DB682872FEB8F56CFB8C238DE89E116429CA563D1EA060BBDEDC"
+    },
+    {
+      "file": "platform/armbian/proteger-viewer.py",
+      "bytes": 14158,
+      "sha256": "F9A17682DEE11BC07BEC69674595EA83DE8A19B70FE4399C88033AFB8594AAB1"
+    },
+    {
+      "file": "platform/armbian/recovery.service.in",
+      "bytes": 293,
+      "sha256": "F83648E3C9A00CB2F068155DB23ACAB8D44CBAB44BF229A2FED126B41CE1CA40"
+    },
+    {
+      "file": "platform/armbian/recovery.timer.in",
+      "bytes": 208,
+      "sha256": "9D7F1EB076BB19C19CE9DF5B00FCDFAB571EB519DBE6BD2E449EE95224E5B259"
+    },
+    {
+      "file": "platform/armbian/recuperar-automatico.py",
+      "bytes": 1631,
+      "sha256": "51D45CE389974E8C64E4A672743C501BCBE3E64536DA0557D0817754153FF4B6"
+    },
+    {
+      "file": "platform/armbian/settings.py",
+      "bytes": 4529,
+      "sha256": "09EC042B2BC0AC6A2F07DC238B6CDEC6E525E77947873EFC7583EEA9CD911B87"
+    },
+    {
+      "file": "platform/armbian/test_local.py",
+      "bytes": 10035,
+      "sha256": "84086AAF742775361F37D23CC66D954721EF6CB5A9D78A53B4CA2EFA71198C3F"
+    },
+    {
+      "file": "platform/armbian/viewer.service.in",
+      "bytes": 1565,
+      "sha256": "0576E5C11B9B345DDF60612493E0D543CB5AF3CC1B2CF5612231AAC94784EBC6"
+    },
+    {
+      "file": "platform/windows/abrir-viewer.cmd",
+      "bytes": 115,
+      "sha256": "74677CD189A659EBDFBE358456AA540BCA480AEC515F9D43F0AD8F5E507FB363"
+    },
+    {
+      "file": "platform/windows/abrir-viewer.ps1",
+      "bytes": 7059,
+      "sha256": "26A94FA5FCF1F8331A0765D0A5C0760598679D5AD44BEB2934F0AADA89C92089"
+    },
+    {
+      "file": "platform/windows/cameras.example.json",
+      "bytes": 410,
+      "sha256": "510396A4D2AE4A6E4F60C2EAF6693D25D3D9A3DCB11202B7067EFA41CB4272FA"
+    },
+    {
+      "file": "platform/windows/configurar.cmd",
+      "bytes": 127,
+      "sha256": "E36892FDD8E71BEB414DD7FFE44CD183FC76C2949468842327D69381A7216282"
+    },
+    {
+      "file": "platform/windows/liberar-rede-local.ps1",
+      "bytes": 1658,
+      "sha256": "A936ABAFD30B8EE78D644C37EB982A982A27F6834879E90F2D9F9543B15B7A18"
+    },
+    {
+      "file": "platform/windows/processos.ps1",
+      "bytes": 3575,
+      "sha256": "56E59B8151FFB90DB5B4B7730DB7E6B128B5FA0F6DB730C18223AFAC9FDFBD31"
+    },
+    {
+      "file": "references.json",
+      "bytes": 375,
+      "sha256": "E7430389E6695B37E5DF21BB8C5E950815029F2AA8BB6A69FEFAE75606054B7F"
+    },
+    {
+      "file": "src/engine/LICENSE",
+      "bytes": 1068,
+      "sha256": "B0DCF4855AF5A72B4DFBD9117C207B330F4CC35658576A0B5351D6E2BECAC546"
+    },
+    {
+      "file": "src/engine/examples/go2rtc_hass/main.go",
+      "bytes": 334,
+      "sha256": "4D03E7794B6451B6851E18A326F87DD723AF40869CB480D5238AB55647A955F9"
+    },
+    {
+      "file": "src/engine/examples/go2rtc_mjpeg/main.go",
+      "bytes": 508,
+      "sha256": "2DDAE6D9A4B1767B1447453B7556A4E11F91D8836B5B4533289B9D1924EDA4B9"
+    },
+    {
+      "file": "src/engine/examples/go2rtc_rtsp/main.go",
+      "bytes": 279,
+      "sha256": "E1A87795446EB11D3FA9ED3EABBB78766F694B867CB095595BF02232E406CC55"
+    },
+    {
+      "file": "src/engine/examples/homekit_info/main.go",
+      "bytes": 2717,
+      "sha256": "91A9F45786EA5DA9378D641AB6C6F2FEDD8CC6C42885FBEE51B729A2833420F9"
+    },
+    {
+      "file": "src/engine/examples/mdns/main.go",
+      "bytes": 658,
+      "sha256": "DE7501891C141AAA4CE3837CA215791384AAF97EE73DA910C60EF56FA4DB489F"
+    },
+    {
+      "file": "src/engine/examples/mod_pinggy/main.go",
+      "bytes": 812,
+      "sha256": "EF80306410C14949A1B64DB62018AF0233DAE475CA386D06030C9F5BEC844205"
+    },
+    {
+      "file": "src/engine/examples/onvif_client/main.go",
+      "bytes": 1750,
+      "sha256": "46A42897A11023B1669DB586D228677DD2665F74A5C2437759E98EECAF705927"
+    },
+    {
+      "file": "src/engine/examples/rtsp_client/main.go",
+      "bytes": 712,
+      "sha256": "D181D73567669E5F1899ABEB139B77C600FE0BB060A18859BC80BBD800D2608D"
+    },
+    {
+      "file": "src/engine/examples/tutk_decoder/main.go",
+      "bytes": 1574,
+      "sha256": "4EE3A4A2CCAA798519C64C27AF2D83ED860257B4C11A04C628DD81869EE8094B"
+    },
+    {
+      "file": "src/engine/go.mod",
+      "bytes": 1787,
+      "sha256": "98FF97CDF778843808BF56C380DDBA073BC011FB96DA5D15EE17BEFDF908FB64"
+    },
+    {
+      "file": "src/engine/go.sum",
+      "bytes": 12909,
+      "sha256": "52228A5C6A74D4A2F35BBACF87DC7D270ECEF37A83D2D311693B7A5A79024B20"
+    },
+    {
+      "file": "src/engine/internal/alsa/alsa.go",
+      "bytes": 113,
+      "sha256": "DF9F247F340955E0FC3CBAE1A608EE21AA17C2796C15F3017B2F5C6756E0601B"
+    },
+    {
+      "file": "src/engine/internal/alsa/alsa_linux.go",
+      "bytes": 1539,
+      "sha256": "FC235DA5ACF50F5B33D505DD0243FEFFF4B8877D15D9D844E4CA390B2C1800D9"
+    },
+    {
+      "file": "src/engine/internal/api/api.go",
+      "bytes": 7977,
+      "sha256": "EE9A635B119C99451F1BCC264E8720DF3A3DF5DD44FD568BB9184B9573A1771E"
+    },
+    {
+      "file": "src/engine/internal/api/config.go",
+      "bytes": 2149,
+      "sha256": "1363595C63C9928617E82987CF6B814F573F7DA9359684210DB7763AD9D07663"
+    },
+    {
+      "file": "src/engine/internal/api/static.go",
+      "bytes": 501,
+      "sha256": "1C73AD3B18BB63F52FF413661A1E199DA5C56B2F675FD49F317C417D03FC7809"
+    },
+    {
+      "file": "src/engine/internal/api/ws/ws.go",
+      "bytes": 4159,
+      "sha256": "5E91BA93712E470D14F32DBD984B4CC24B129F045A18E536EF2D9CCCF8A36946"
+    },
+    {
+      "file": "src/engine/internal/app/app.go",
+      "bytes": 2873,
+      "sha256": "584FCCE348685AD0ABD530DF17A885E5BD711B173663D5563A6E66FEDAB6D52F"
+    },
+    {
+      "file": "src/engine/internal/app/config.go",
+      "bytes": 2051,
+      "sha256": "86E96409F4CBB103D94D74B7F171D1D1ED3FAE81127C19676C87C933AC99BDA3"
+    },
+    {
+      "file": "src/engine/internal/app/log.go",
+      "bytes": 4008,
+      "sha256": "22BAEF769B15809D8A80D709483BBD777E5FF134DB8CFFCE20BE9960C11865A3"
+    },
+    {
+      "file": "src/engine/internal/app/storage.go",
+      "bytes": 939,
+      "sha256": "822B66136E4F87FD002F9E0FA167CE9E1D3CCB0275DAD9B0DA718C3C3CE40E3A"
+    },
+    {
+      "file": "src/engine/internal/bubble/bubble.go",
+      "bytes": 276,
+      "sha256": "645F8C26C048558F55F513ADE7ADB2A48EC92516FB7DB282BCC85DC3E26C5B2C"
+    },
+    {
+      "file": "src/engine/internal/debug/debug.go",
+      "bytes": 128,
+      "sha256": "AEE96CBCD231415EBFDA5E468778D220BA4ADE21E50EA4F2832D6819681EF72F"
+    },
+    {
+      "file": "src/engine/internal/debug/stack.go",
+      "bytes": 1431,
+      "sha256": "A0B561107F9432CBC9503505254FABC98ABEBBD2D8CFED91A94E3F094E61A8D8"
+    },
+    {
+      "file": "src/engine/internal/doorbird/doorbird.go",
+      "bytes": 716,
+      "sha256": "99EA40CD9A6E6ADE2FD96F6806A7743FF0DC6DDBA5CA5E72A18EB4A54FCC7223"
+    },
+    {
+      "file": "src/engine/internal/dvrip/dvrip.go",
+      "bytes": 3433,
+      "sha256": "79183D0C842E4DF81ACAEF9F111CB23C20857A9DD695ED3E369F1294B726DBE4"
+    },
+    {
+      "file": "src/engine/internal/echo/echo.go",
+      "bytes": 873,
+      "sha256": "9A6DBEF54D6AE1BB06CAF99AF9983D4157757422A60ACFDE2B2F631015F02EBD"
+    },
+    {
+      "file": "src/engine/internal/eseecloud/eseecloud.go",
+      "bytes": 185,
+      "sha256": "90AAADAD2DF718788C515CD80E3D409D1EEEC154A562A3BD9C0A7B59621136E5"
+    },
+    {
+      "file": "src/engine/internal/exec/exec.go",
+      "bytes": 5772,
+      "sha256": "BAD66DCDDA133A0F4B17377F2BEBADDBAE66C9A207AEE5F3E9E94D4721AF8D6F"
+    },
+    {
+      "file": "src/engine/internal/expr/expr.go",
+      "bytes": 536,
+      "sha256": "878862B99A8A554F7CC106A5927C693E5873A213A154D5B4165331E04829FA5A"
+    },
+    {
+      "file": "src/engine/internal/ffmpeg/api.go",
+      "bytes": 1054,
+      "sha256": "8CE501D9A55D7D70B88328997D698F3F986A9F9D66236248474921009F1C937F"
+    },
+    {
+      "file": "src/engine/internal/ffmpeg/device/device_bsd.go",
+      "bytes": 2640,
+      "sha256": "8621FE6D8D1689696DDA3FFB13D1ADDE77C92B8F237A17AA9DF59B8E67C87908"
+    },
+    {
+      "file": "src/engine/internal/ffmpeg/device/device_darwin.go",
+      "bytes": 1974,
+      "sha256": "B69ECC99D06401170CB5EF278B25DD8B1E5C30BB48165551F767CF4EE3093F75"
+    },
+    {
+      "file": "src/engine/internal/ffmpeg/device/device_unix.go",
+      "bytes": 2563,
+      "sha256": "CB9CC1892B211E344E8FFD941041749B719A24B4FF9165C179D14E3D638771AA"
+    },
+    {
+      "file": "src/engine/internal/ffmpeg/device/device_windows.go",
+      "bytes": 1751,
+      "sha256": "C16ADD0757356E5F61A7607F68AE8280DA0CB930AC9FBD9290CC95D6EA45D224"
+    },
+    {
+      "file": "src/engine/internal/ffmpeg/device/devices.go",
+      "bytes": 734,
+      "sha256": "FDFA98715D379CF7F0347585715453BCBB97A673606A786C21551BE982F75CF4"
+    },
+    {
+      "file": "src/engine/internal/ffmpeg/ffmpeg.go",
+      "bytes": 12165,
+      "sha256": "05C32E0BE11339C6E7D63209B5911D7C5BDD393B9B7F4825C980E2C8FEAC13A9"
+    },
+    {
+      "file": "src/engine/internal/ffmpeg/ffmpeg_test.go",
+      "bytes": 25745,
+      "sha256": "7689ABB42FCE32E1A2D51508BABB33895890F68F3F6569168BD6211E1AB13CF4"
+    },
+    {
+      "file": "src/engine/internal/ffmpeg/hardware/hardware.go",
+      "bytes": 6036,
+      "sha256": "E23B716ED28AB85ACB65587CBF7D8E5DC0D68EC23C36991D44EF6C2FD704D626"
+    },
+    {
+      "file": "src/engine/internal/ffmpeg/hardware/hardware_bsd.go",
+      "bytes": 1437,
+      "sha256": "1D9733749589E10E64194A0BB3A964044D8E581849B0589C2921507CBDB9F8A5"
+    },
+    {
+      "file": "src/engine/internal/ffmpeg/hardware/hardware_darwin.go",
+      "bytes": 879,
+      "sha256": "583FC8F3D220F1BBA9E9E5B1F819D05F22B2C7BD78B5A587B0D30E81C97BA948"
+    },
+    {
+      "file": "src/engine/internal/ffmpeg/hardware/hardware_unix.go",
+      "bytes": 3257,
+      "sha256": "15967A60B72C993596955BCF1CD19C7D77EB0EE400C33EC6DCF1543872F5B98E"
+    },
+    {
+      "file": "src/engine/internal/ffmpeg/hardware/hardware_windows.go",
+      "bytes": 1603,
+      "sha256": "3EDFBF36C5DCC8B9EF9CECE6700EF928EDBB5CA4D395C8D790507B4F508CB099"
+    },
+    {
+      "file": "src/engine/internal/ffmpeg/jpeg.go",
+      "bytes": 1723,
+      "sha256": "034992D91A753BDE2A4309E90D34B7442FFF49AC3E23C0B9A2192A63B826E145"
+    },
+    {
+      "file": "src/engine/internal/ffmpeg/jpeg_test.go",
+      "bytes": 718,
+      "sha256": "500ED720E8D9AEBF99FA4A04D5290F299594252ED4304D86803000EE50252A7A"
+    },
+    {
+      "file": "src/engine/internal/ffmpeg/producer.go",
+      "bytes": 3079,
+      "sha256": "2C02A88E3DD1930B58D269DCCC82BAA14A46ADD350941E273E4E4266E9EA936B"
+    },
+    {
+      "file": "src/engine/internal/ffmpeg/version.go",
+      "bytes": 794,
+      "sha256": "84505F3614924B54C5B71C5435CECBD771C6A1D64DB60A1E42706A6534110253"
+    },
+    {
+      "file": "src/engine/internal/ffmpeg/virtual/virtual.go",
+      "bytes": 1581,
+      "sha256": "39A35AFD9264C2CC7CDCA913E92E58EA0F68BD03211B281E36DCB37FF9B48013"
+    },
+    {
+      "file": "src/engine/internal/ffmpeg/virtual/virtual_test.go",
+      "bytes": 483,
+      "sha256": "A61DDF1C0A3ADCBEA86017F158E2810C0F4D07816F4B8BE19E9D2CF98A4D4F3D"
+    },
+    {
+      "file": "src/engine/internal/flussonic/flussonic.go",
+      "bytes": 185,
+      "sha256": "BA0FA27D6C45980BCDBACC1F08D1D02AE9D86DCBFA9E6441FCC4E4AD1F164F8F"
+    },
+    {
+      "file": "src/engine/internal/gopro/gopro.go",
+      "bytes": 602,
+      "sha256": "55C9FACEC5E25C6D595615CD4BBDB14E3BF5E1E26D151A3EA5854CD737872E97"
+    },
+    {
+      "file": "src/engine/internal/hass/api.go",
+      "bytes": 2268,
+      "sha256": "274362B7DD527D262F578298519B0A34FBE158E3D32420AE71F375D636B84251"
+    },
+    {
+      "file": "src/engine/internal/hass/hass.go",
+      "bytes": 5580,
+      "sha256": "39B303D93A1FCE38654DB0FA9139E6A5EB1524C98B35FA2E636319962F7B0C91"
+    },
+    {
+      "file": "src/engine/internal/hls/hls.go",
+      "bytes": 4755,
+      "sha256": "7DB8799F18F69AE767CF4FF14094594D118864FC4212B4431A6F1465AB633835"
+    },
+    {
+      "file": "src/engine/internal/hls/session.go",
+      "bytes": 2390,
+      "sha256": "D9ED65D07BB824F53662E9DB46F6508E41BC332BF4FDA41879B099A89FADEB04"
+    },
+    {
+      "file": "src/engine/internal/hls/ws.go",
+      "bytes": 1102,
+      "sha256": "77BDEF21B6F40F56FFA1F65D2C423382A293FFD315C29C65BBA45E2A196A16DB"
+    },
+    {
+      "file": "src/engine/internal/homekit/api.go",
+      "bytes": 3911,
+      "sha256": "D2AE9E44C0BFBF833374E180F5144853AF38FEECF58D6BFA3950283D420C5F14"
+    },
+    {
+      "file": "src/engine/internal/homekit/homekit.go",
+      "bytes": 4850,
+      "sha256": "DE31FED28C3B0D4A86FFDB4C4A8FAF15C3FD657DC54075F5C4A13F044B66E408"
+    },
+    {
+      "file": "src/engine/internal/homekit/server.go",
+      "bytes": 9551,
+      "sha256": "A43AB297DA86832596C9467C956C8B2E064DACC6DCC69C4EC33BFA210DA789AE"
+    },
+    {
+      "file": "src/engine/internal/http/http.go",
+      "bytes": 2952,
+      "sha256": "2CE7BAE3C97BC1486891BFD9075AAEDD24D635E5F1772A0125DD03B01279564D"
+    },
+    {
+      "file": "src/engine/internal/isapi/init.go",
+      "bytes": 272,
+      "sha256": "83F2C1545D9B2FB5B0C66A8CE5BE2039DBC579850C07C8C4188CE006A33201E2"
+    },
+    {
+      "file": "src/engine/internal/ivideon/ivideon.go",
+      "bytes": 177,
+      "sha256": "4E671DC7F8D6B662E6B8C3380B928F80B9F09F5C7336E1C29C9BAEA612942CE3"
+    },
+    {
+      "file": "src/engine/internal/mjpeg/mjpeg.go",
+      "bytes": 5155,
+      "sha256": "6CD8289709658983C8375EE63C0D1462F9AB0C30525AB7EFB9E9D3B625E2C136"
+    },
+    {
+      "file": "src/engine/internal/mp4/mp4.go",
+      "bytes": 3637,
+      "sha256": "026604ECDBEB8783BAE4127D8C76BE514442D6BF2DF9C7599CDE01F6A44CCC8A"
+    },
+    {
+      "file": "src/engine/internal/mp4/viewer_session.go",
+      "bytes": 325,
+      "sha256": "535F925816F6B5B9CAF82D37731205AB33A60B4344FEC475352CB13C8CE18532"
+    },
+    {
+      "file": "src/engine/internal/mp4/viewer_session_test.go",
+      "bytes": 674,
+      "sha256": "278F289FE60F79930EFD3443A02FB69FFE4C41F870CAFC9AA34B7D2A25D849BD"
+    },
+    {
+      "file": "src/engine/internal/mp4/ws.go",
+      "bytes": 1956,
+      "sha256": "1DD42BF09096BFCE305942B7D20A5CAEFB800F7472231124865729C297FAB6A4"
+    },
+    {
+      "file": "src/engine/internal/mpegts/aac.go",
+      "bytes": 652,
+      "sha256": "D7F9B8FE9F82D5B47D1F3092E5AD67A4BDE085095A09E3BD8F3CF6C1C90E5E44"
+    },
+    {
+      "file": "src/engine/internal/mpegts/mpegts.go",
+      "bytes": 1425,
+      "sha256": "10800C6900DD543FE7D2622720D8DF7E1C9C08514D83C7B5AC16A99F9C39F9B1"
+    },
+    {
+      "file": "src/engine/internal/multitrans/multitrans.go",
+      "bytes": 189,
+      "sha256": "6D7D858811EDBE36D5D1257E7B8196BC8D282B2F7593EF0451B01DD5ABB4159D"
+    },
+    {
+      "file": "src/engine/internal/nest/init.go",
+      "bytes": 1209,
+      "sha256": "55B47D839DBE3ADDD9B39DF9501189306982D1CB56E307827D0589E49E648200"
+    },
+    {
+      "file": "src/engine/internal/ngrok/ngrok.go",
+      "bytes": 1670,
+      "sha256": "66CDBDD6852038037445CA1C2E9BA75AC5A16467E829CA779A55F68B037575BD"
+    },
+    {
+      "file": "src/engine/internal/onvif/onvif.go",
+      "bytes": 6062,
+      "sha256": "0E09CB2B835206EC5638569FB7956303A8FDAF17E3A4637A89AE7AE9FEA958B0"
+    },
+    {
+      "file": "src/engine/internal/pinggy/pinggy.go",
+      "bytes": 917,
+      "sha256": "0C4BDCD97DBAEEDD0B82F096CD7565B19BA21C019998E804250748F0D6DFD8F9"
+    },
+    {
+      "file": "src/engine/internal/ring/ring.go",
+      "bytes": 2515,
+      "sha256": "2A504A29F68013224EBEF5C54E924665061245494562CB03EDA6C1F591628E4D"
+    },
+    {
+      "file": "src/engine/internal/roborock/roborock.go",
+      "bytes": 2136,
+      "sha256": "1EE6B7EFA2AE4981DE91321E7BCAB97861EDCD374CA6A0FBE12A514099B10E4D"
+    },
+    {
+      "file": "src/engine/internal/rtmp/rtmp.go",
+      "bytes": 3803,
+      "sha256": "C71C56F58C0961204BE7348A3C64A73067509DBA697F981BD82ECAD556666ACB"
+    },
+    {
+      "file": "src/engine/internal/rtsp/rtsp.go",
+      "bytes": 6955,
+      "sha256": "6FA629EE834027CFE33392DFAD9DC34AF53866DD0114F9BC4595175C09EAF504"
+    },
+    {
+      "file": "src/engine/internal/srtp/srtp.go",
+      "bytes": 486,
+      "sha256": "952AD057B9AF4EED6BCC0315D8CCFA46F9A75CB344D2D81E83E3B06596F5B058"
+    },
+    {
+      "file": "src/engine/internal/streams/add_consumer.go",
+      "bytes": 4260,
+      "sha256": "12DA29C66F28F5DABAB58D9DDBB31E93AFDD2CB0E16D07684F2FBD3230EDD565"
+    },
+    {
+      "file": "src/engine/internal/streams/api.go",
+      "bytes": 4336,
+      "sha256": "9A0299418FA8B2A16B5A2179F46F1625651757DAF3466AE594F501C8CC99BF53"
+    },
+    {
+      "file": "src/engine/internal/streams/api_test.go",
+      "bytes": 1845,
+      "sha256": "C82EC3E6D866308CFD50A809DC5075F2F8DE8149E77738282F125FD89336C33A"
+    },
+    {
+      "file": "src/engine/internal/streams/dot.go",
+      "bytes": 4078,
+      "sha256": "61351ED33E82A2565388B0FA768C255E73A54B451F6CAD0B5D4E9A26120EEB41"
+    },
+    {
+      "file": "src/engine/internal/streams/handlers.go",
+      "bytes": 2824,
+      "sha256": "39A1DFB3847DA0ECC9E8709E52624FA2E65EAC2A6C9100F62028272D663A0B2E"
+    },
+    {
+      "file": "src/engine/internal/streams/helpers.go",
+      "bytes": 362,
+      "sha256": "ADAE9B90C232AC3269FE7548A009F7CA3C3447BD3D10775CAA13225E23BF8D34"
+    },
+    {
+      "file": "src/engine/internal/streams/play.go",
+      "bytes": 3018,
+      "sha256": "39F0221523DCC88E76EC086158540DF2C4898FA1EB9FC1C264153E3B6E30ACC2"
+    },
+    {
+      "file": "src/engine/internal/streams/preload.go",
+      "bytes": 1322,
+      "sha256": "AB8E1ABB7B6A001C724E2E320AF35DF1E91C273001D93430395BA19CB0DC82BE"
+    },
+    {
+      "file": "src/engine/internal/streams/producer.go",
+      "bytes": 4703,
+      "sha256": "7379C7240249312417617EF0F8663678EF6E757699D64B8D6BAEF8EF65078A36"
+    },
+    {
+      "file": "src/engine/internal/streams/publish.go",
+      "bytes": 607,
+      "sha256": "9FE1D53935600EEDEFEA97DA7B45A7E9E24596563340834303A39C2298622036"
+    },
+    {
+      "file": "src/engine/internal/streams/stream.go",
+      "bytes": 2608,
+      "sha256": "D22E8D1C1AEE22048A53FBB26DE2458A6A28FE022D93A143BBF55699E6C5ABE3"
+    },
+    {
+      "file": "src/engine/internal/streams/stream_test.go",
+      "bytes": 1072,
+      "sha256": "2ED4770A7E72DA9B2B0E012271A002E13770381C8FAEDC2669ADDFFB322E0DE1"
+    },
+    {
+      "file": "src/engine/internal/streams/streams.go",
+      "bytes": 3683,
+      "sha256": "077937550D2AAAB5D1EC34C14185F11959EDDDCD20D6CA2BDB98D27AADDE25DA"
+    },
+    {
+      "file": "src/engine/internal/tapo/tapo.go",
+      "bytes": 516,
+      "sha256": "9FA2646FBFD1A256B628F0A54BD7C82E52C856773DCED74AE9C649FCD23D93D0"
+    },
+    {
+      "file": "src/engine/internal/tuya/tuya.go",
+      "bytes": 6147,
+      "sha256": "7D2F919CD569A22F5B711CA5075FDA25011E8E8DF7DF485456950C538CE7CECC"
+    },
+    {
+      "file": "src/engine/internal/v4l2/v4l2.go",
+      "bytes": 113,
+      "sha256": "2EEBD7F98C8690097745DD4FAFB20E249FEA9DDF9C7D1ECEF1B17A697A7F9C9A"
+    },
+    {
+      "file": "src/engine/internal/v4l2/v4l2_linux.go",
+      "bytes": 1917,
+      "sha256": "3E7B57818E32B456F384B8E10092E6729C6EBBBF7A2F828BE4FF4BAE62A927F8"
+    },
+    {
+      "file": "src/engine/internal/webrtc/candidates.go",
+      "bytes": 3610,
+      "sha256": "8327FCA65F21F435B9332242F15708E18D74416D006E935FFDAF118447A20761"
+    },
+    {
+      "file": "src/engine/internal/webrtc/client.go",
+      "bytes": 6091,
+      "sha256": "6F92C3ABE418D99BDD3B491A860956C6E16B31A554D2970894C82017890044E4"
+    },
+    {
+      "file": "src/engine/internal/webrtc/client_creality.go",
+      "bytes": 3057,
+      "sha256": "195E15CFB0FAE2F02492FF019F915E5146464F58D6B2EC15E4B24D6B5344C04E"
+    },
+    {
+      "file": "src/engine/internal/webrtc/kinesis.go",
+      "bytes": 5076,
+      "sha256": "4F68E2C87A9155A24794E7623B9CB19248283E3483CC2BF3C22568B3D63E9DE7"
+    },
+    {
+      "file": "src/engine/internal/webrtc/milestone.go",
+      "bytes": 5158,
+      "sha256": "3542B5A5BA0B37591C8C91709774A575CB58668CC3484724222CEA6DCB2ACF71"
+    },
+    {
+      "file": "src/engine/internal/webrtc/openipc.go",
+      "bytes": 3529,
+      "sha256": "38017EE973CCC69895B45464DFF231F54B8D3F4D4CD0B7761F62EC08E76B67D0"
+    },
+    {
+      "file": "src/engine/internal/webrtc/server.go",
+      "bytes": 5638,
+      "sha256": "95870849E5B856113B17921F80C68D19A2913F06350F9D52613CEE44CF802899"
+    },
+    {
+      "file": "src/engine/internal/webrtc/switchbot.go",
+      "bytes": 930,
+      "sha256": "F62F53A852E4BB8C3D305E2F556926C3D1A1BE56DF088747E673793C38CC27C7"
+    },
+    {
+      "file": "src/engine/internal/webrtc/viewer_session.go",
+      "bytes": 265,
+      "sha256": "EEE51749EF5271C130E815868F23C33F3B19C2D9F28A9ED67EBF3872A171CF35"
+    },
+    {
+      "file": "src/engine/internal/webrtc/viewer_session_test.go",
+      "bytes": 855,
+      "sha256": "859CE786D0FE699130B4CC05E38FDBFF6DBE8B9EF84B02BD6103D74E9026ED2B"
+    },
+    {
+      "file": "src/engine/internal/webrtc/webrtc.go",
+      "bytes": 7804,
+      "sha256": "E88729F1DF488F213E7AB4E55C5BCE392A9F48D3AF51E6F05CF01A4778D89D8E"
+    },
+    {
+      "file": "src/engine/internal/webrtc/webrtc_test.go",
+      "bytes": 2142,
+      "sha256": "D0667F9B25F0BA73908F16E6E48B75C2A9E9C622C57EB38AAFF03ACD3B7133FD"
+    },
+    {
+      "file": "src/engine/internal/webtorrent/init.go",
+      "bytes": 3914,
+      "sha256": "D57278E74A22B248D26CDEA624C02A0A67AB26B170157879B26140750A84DF90"
+    },
+    {
+      "file": "src/engine/internal/webtorrent/tracker.go",
+      "bytes": 2461,
+      "sha256": "DB2F3AAEEB40C21F260A2DC6934F4486B212AF34BFFA68574A6287F503E6CCAC"
+    },
+    {
+      "file": "src/engine/internal/wyoming/wyoming.go",
+      "bytes": 2334,
+      "sha256": "4E4E089B9ED0E291837D7CA47B5B5F2412D795E39F7A140BA3C41DC7B1C0C133"
+    },
+    {
+      "file": "src/engine/internal/wyze/wyze.go",
+      "bytes": 4366,
+      "sha256": "B2AEF64FF6DCB88FD41BAB8E2B44F8B0722B42D1B210B74718DEE3368726AD72"
+    },
+    {
+      "file": "src/engine/internal/xiaomi/xiaomi.go",
+      "bytes": 7845,
+      "sha256": "4B346E51FBDA59D1D53AD714031EB85C9F1D34B6FD77814DE87248A5AF832948"
+    },
+    {
+      "file": "src/engine/internal/yandex/goloom.go",
+      "bytes": 3955,
+      "sha256": "685ADB100E7A64B54F7F770CE2CA0B62A68B2B5FF326147F40FBC92EA066DFFE"
+    },
+    {
+      "file": "src/engine/internal/yandex/yandex.go",
+      "bytes": 982,
+      "sha256": "CFD1629D87252A1C220FAB38C0C1B695AE5620B22253079B95FF96CA036B3868"
+    },
+    {
+      "file": "src/engine/main.go",
+      "bytes": 4094,
+      "sha256": "24346BA8775AAAD58965568C742D3A95FF1815A118C398B159917ECC7C49D50C"
+    },
+    {
+      "file": "src/engine/pkg/aac/aac.go",
+      "bytes": 2942,
+      "sha256": "CE24EBD856956AABAB78AD817943773946E3925AC682E391BC96FB186063813F"
+    },
+    {
+      "file": "src/engine/pkg/aac/aac_test.go",
+      "bytes": 1440,
+      "sha256": "88FCDD47C2C235B4237E209B7B7665F2314BDB8DF8D6D55DD3551A1479C1406B"
+    },
+    {
+      "file": "src/engine/pkg/aac/adts.go",
+      "bytes": 5044,
+      "sha256": "AF2D697B9FCBB01919CCC9BFACAC22B04A703769BC597D6D8614C3F720072FFA"
+    },
+    {
+      "file": "src/engine/pkg/aac/consumer.go",
+      "bytes": 1135,
+      "sha256": "B395E584F74771A911A178115C8D34B5CB3F308548E9838B1E3D3200F3529325"
+    },
+    {
+      "file": "src/engine/pkg/aac/producer.go",
+      "bytes": 1473,
+      "sha256": "9EE484836DACA8F63DDCD391B0FBCCD7DBE7BCC21085542F7F0B3314034E3741"
+    },
+    {
+      "file": "src/engine/pkg/aac/rtp.go",
+      "bytes": 3743,
+      "sha256": "16E5C351AEDA7D5539C2F1101DF147EA84955B28AED7BB3DAAA78B4AED548AEB"
+    },
+    {
+      "file": "src/engine/pkg/aac/rtp_test.go",
+      "bytes": 1710,
+      "sha256": "106923187B2972F476596C9CF6CA2654BFBF4F1397075AE00A9C0789271A0BF0"
+    },
+    {
+      "file": "src/engine/pkg/alsa/capture_linux.go",
+      "bytes": 1790,
+      "sha256": "C78DC872B16B44351B753A719B5AF8A0DE6791249B05F6E9505D6F478A29DB26"
+    },
+    {
+      "file": "src/engine/pkg/alsa/device/asound_32bit.go",
+      "bytes": 6048,
+      "sha256": "A83BF4809E4CE2CDFC797A6A7B43EFABFA789B6AD6915D855434442250C82985"
+    },
+    {
+      "file": "src/engine/pkg/alsa/device/asound_64bit.go",
+      "bytes": 6053,
+      "sha256": "1EAB79AFEA9AB32E2975837B8B63899FF82649DB7FB0E462722C97D2088EE017"
+    },
+    {
+      "file": "src/engine/pkg/alsa/device/asound_mipsle.go",
+      "bytes": 6025,
+      "sha256": "1F15487903E6E358878BC8B2A80A51D5E9CDE0B8A4C966C7AB90B1B2E59541EA"
+    },
+    {
+      "file": "src/engine/pkg/alsa/device/device_linux.go",
+      "bytes": 5885,
+      "sha256": "0573104CA18E872CAC9603C062C58983FF54BE1929869EBB3D86B8955253DC81"
+    },
+    {
+      "file": "src/engine/pkg/alsa/device/ioctl_linux.go",
+      "bytes": 404,
+      "sha256": "7482B883360D7DED8F845EEF8E51565D77CA592C10415BA5AB85249EAF62A3B4"
+    },
+    {
+      "file": "src/engine/pkg/alsa/open_linux.go",
+      "bytes": 893,
+      "sha256": "478B13E8EEB24C4A98FEF16615CCE839594D4260FE6F272B02CFA766FF88A189"
+    },
+    {
+      "file": "src/engine/pkg/alsa/playback_linux.go",
+      "bytes": 1974,
+      "sha256": "5ED029FC5D34501D9347CF5329FA726F5C856ED2F0F1EED9F6684B0604EE43EE"
+    },
+    {
+      "file": "src/engine/pkg/ascii/ascii.go",
+      "bytes": 6732,
+      "sha256": "576AD7A12EE6413459BF06FAA041A172A40A183C0B3C441791E8506467BB382F"
+    },
+    {
+      "file": "src/engine/pkg/bits/reader.go",
+      "bytes": 2624,
+      "sha256": "8C03C55621572158228D4773A1444DB1757DDFDA7EDA6F0C853B6094395276E6"
+    },
+    {
+      "file": "src/engine/pkg/bits/writer.go",
+      "bytes": 1524,
+      "sha256": "ED9C09E56659D8CBAB4B40969CD21E981E6182C32C9CCAB27906E915435DA842"
+    },
+    {
+      "file": "src/engine/pkg/bubble/client.go",
+      "bytes": 5700,
+      "sha256": "B564F885A954EA9E12C16CFBE81354868D00DAB9AB829DAE14F50FF5E77CB3C0"
+    },
+    {
+      "file": "src/engine/pkg/bubble/producer.go",
+      "bytes": 1529,
+      "sha256": "9E66D2036507E6ED84DEF972D3928C6548BFAC4FD4C92554CE29B5EFC4B8DCAE"
+    },
+    {
+      "file": "src/engine/pkg/core/codec.go",
+      "bytes": 5865,
+      "sha256": "23E6007F337630D743022F833967986DD3D272C14010F98A1C5A36C6DB951448"
+    },
+    {
+      "file": "src/engine/pkg/core/connection.go",
+      "bytes": 3424,
+      "sha256": "96B9A7FEA750B1BDB3B1AC1C67B86C4810BFC9834F5BD634F5256511B92079C7"
+    },
+    {
+      "file": "src/engine/pkg/core/core.go",
+      "bytes": 2056,
+      "sha256": "7DF57E5DE6C01DD15ADEB9DCD35AB76BFD109DA202EA1815791DDE978CC2C020"
+    },
+    {
+      "file": "src/engine/pkg/core/core_test.go",
+      "bytes": 2520,
+      "sha256": "24BECCADF0A7B8EF05C0912C71ED21A26F4B41E56F84ADBFEFFB7ED5A9D0520B"
+    },
+    {
+      "file": "src/engine/pkg/core/helpers.go",
+      "bytes": 1962,
+      "sha256": "4CE28286F2402C4F39CC19C8512D817F8DC6807822DC402C4AAC93EA2A3C2736"
+    },
+    {
+      "file": "src/engine/pkg/core/listener.go",
+      "bytes": 307,
+      "sha256": "1BD0AFE4F7F714568E6A17B2DBE6055F9F676E3E8EAB289D480A4A2272484503"
+    },
+    {
+      "file": "src/engine/pkg/core/media.go",
+      "bytes": 4544,
+      "sha256": "339D74CCC56EBEE79EB1EFE276C4DE9AB454873CC925175100AF59FC1103FB82"
+    },
+    {
+      "file": "src/engine/pkg/core/media_test.go",
+      "bytes": 1420,
+      "sha256": "40A0CB5A4E1239BFDF81964105E735D3E1F80F203B44940CAA42DC696E2715F5"
+    },
+    {
+      "file": "src/engine/pkg/core/node.go",
+      "bytes": 1499,
+      "sha256": "E50A5C290499D6089434592CB7BD6C36B5DD3A7D02D37BACCF8330A6EF1A760D"
+    },
+    {
+      "file": "src/engine/pkg/core/readbuffer.go",
+      "bytes": 2259,
+      "sha256": "40662CE7CD04A6A2FBA7B1F2BE3E23B56CFFAF6D5299D2CD62E4DE33B859D546"
+    },
+    {
+      "file": "src/engine/pkg/core/readbuffer_test.go",
+      "bytes": 1215,
+      "sha256": "BD75F0D146E90AFC06E5943B771EB669E7C5937889CB68A859BEA1B07556D5BE"
+    },
+    {
+      "file": "src/engine/pkg/core/slices.go",
+      "bytes": 963,
+      "sha256": "E85F18E0773702438C42D22C01A8904CC38F65A212F1FAB08FD2A0F64F25772E"
+    },
+    {
+      "file": "src/engine/pkg/core/track.go",
+      "bytes": 4166,
+      "sha256": "6A8CF66C10B46D751555E90979ED7D11038BEBA96E6861F777BF2AD458EF9649"
+    },
+    {
+      "file": "src/engine/pkg/core/track_test.go",
+      "bytes": 971,
+      "sha256": "0F8B690F3A1CE9CAE678527F5D386DCFF8523CD874110376EE7A2D33D394FD71"
+    },
+    {
+      "file": "src/engine/pkg/core/waiter.go",
+      "bytes": 1030,
+      "sha256": "D663F7E3A39E7E32B38EAC6C9779DBDB48039D71C4B7ABEBD364829BB39B3D66"
+    },
+    {
+      "file": "src/engine/pkg/core/worker.go",
+      "bytes": 671,
+      "sha256": "FED6182E04ABAC2C7A6FC6834124A74BA0D3FA3DF2D2A11260F99C557160247E"
+    },
+    {
+      "file": "src/engine/pkg/core/writebuffer.go",
+      "bytes": 2009,
+      "sha256": "9358F57EBBE675EF80DCF4DF95DC02D661C68E4B7D3CF528011673A1C368D4D2"
+    },
+    {
+      "file": "src/engine/pkg/creds/creds.go",
+      "bytes": 1469,
+      "sha256": "E9EC3D603F091D041AB87ABA255AA3233F47B10C0DA85A2E5559530A61EAFA3E"
+    },
+    {
+      "file": "src/engine/pkg/creds/secrets.go",
+      "bytes": 1430,
+      "sha256": "BA906E61095603CA06804D23A22DAE0A49FA83D4271CD479A5700CBB71A65187"
+    },
+    {
+      "file": "src/engine/pkg/creds/secrets_test.go",
+      "bytes": 283,
+      "sha256": "9CC908D5FFEDAFC940819038B2227F82CB061ABFFCCE94EA84CCBDA4132640BD"
+    },
+    {
+      "file": "src/engine/pkg/debug/conn.go",
+      "bytes": 739,
+      "sha256": "8DC38BFAAD6F6AD8EDBEC18EF062EE6452AC720FC2B03FB41E7CC6F5ABEA3873"
+    },
+    {
+      "file": "src/engine/pkg/debug/debug.go",
+      "bytes": 1121,
+      "sha256": "16C7313886FD23907250AA61B1CD8E475FAE83977B1486569E54EF0994A48486"
+    },
+    {
+      "file": "src/engine/pkg/doorbird/backchannel.go",
+      "bytes": 1944,
+      "sha256": "B74E164493E41826E8D8C090A651C949825905BA367D9FAEC4D70812029632CB"
+    },
+    {
+      "file": "src/engine/pkg/dvrip/backchannel.go",
+      "bytes": 1556,
+      "sha256": "1FC7AE7B3CBE45976DBE250954D55D9F44EB64F4BC6808C21B47114F3DE108CE"
+    },
+    {
+      "file": "src/engine/pkg/dvrip/client.go",
+      "bytes": 8821,
+      "sha256": "982B0DBF803E25FC93A82DB3C65CC441290792317661E0F898D33B143237DAA9"
+    },
+    {
+      "file": "src/engine/pkg/dvrip/dvrip.go",
+      "bytes": 1063,
+      "sha256": "30D064CC0F5B247270C44D454473B190F00F3E37F0E1088DE2B2E4C6F76ED859"
+    },
+    {
+      "file": "src/engine/pkg/dvrip/producer.go",
+      "bytes": 6055,
+      "sha256": "B1042C906F0DA2F4E2F24CBD00F2CDC58D89D4F2903A21EC9DB162F478EBF903"
+    },
+    {
+      "file": "src/engine/pkg/dvrip/xm_alarm_test.go",
+      "bytes": 2017,
+      "sha256": "5AD23305EB56E2451B08D979114E1C4E2AA05FD1DDEFAB6B9170368F5B18E221"
+    },
+    {
+      "file": "src/engine/pkg/dvrip/xm_assembler.go",
+      "bytes": 3788,
+      "sha256": "B093A24DB2D6E6C1316B5327165C2E1274E4B19C295C6747B6026909806A06D5"
+    },
+    {
+      "file": "src/engine/pkg/dvrip/xm_assembler_test.go",
+      "bytes": 4367,
+      "sha256": "38BFBFD93FAB58B438DF7D0F5AB0D0A5A8AA676E5F83486FBBB6519BBC421B79"
+    },
+    {
+      "file": "src/engine/pkg/dvrip/xm_close_test.go",
+      "bytes": 2462,
+      "sha256": "F5D75BC148287930A640094EE28EE10D20F22BCAF147EEE609131C125036468E"
+    },
+    {
+      "file": "src/engine/pkg/dvrip/xm_compat_test.go",
+      "bytes": 3944,
+      "sha256": "5A723C9AEBCF0EDF68514C99A0EBA746E3682C949A55979AF3B6C662863F2BE0"
+    },
+    {
+      "file": "src/engine/pkg/dvrip/xm_media.go",
+      "bytes": 3473,
+      "sha256": "417E6E07B3F86E4C7A1B1D21C1A3E70CAC4BEC538BF560902FFABB909063312E"
+    },
+    {
+      "file": "src/engine/pkg/dvrip/xm_media_test.go",
+      "bytes": 3206,
+      "sha256": "7B470AA7251B386DBF643C3222329C1BB69408DC388FC0391D67ED05661C0B19"
+    },
+    {
+      "file": "src/engine/pkg/dvrip/xm_prelogin.go",
+      "bytes": 1367,
+      "sha256": "72678FF0C778E591FECE361CC2136E047B068A854FEB3E96B6EBAA1E4CACEBF7"
+    },
+    {
+      "file": "src/engine/pkg/dvrip/xm_probe_test.go",
+      "bytes": 3000,
+      "sha256": "FB97A15EFAF56F887A921E41C6FF48381B22A4587DCFE997FEE1D36BF1C447C9"
+    },
+    {
+      "file": "src/engine/pkg/dvrip/xm_recovery_test.go",
+      "bytes": 2990,
+      "sha256": "8808CAA4F8739EA790C38B8B5D55A1C50AFD16CB9ED948445DD4C3DD24BE1A84"
+    },
+    {
+      "file": "src/engine/pkg/dvrip/xm_session.go",
+      "bytes": 1816,
+      "sha256": "75CF6FDE8104D261A4F221390859C11C7368C9E94042D52F1F2F2725FE331ED6"
+    },
+    {
+      "file": "src/engine/pkg/dvrip/xm_session_test.go",
+      "bytes": 1715,
+      "sha256": "F15FFC8D09DD59C76ECC9993E31CAEDCA6DA7934016A9F6763C4A3DA5E6D3E5B"
+    },
+    {
+      "file": "src/engine/pkg/dvrip/xm_timeline.go",
+      "bytes": 4564,
+      "sha256": "9B6BBCF4E0398A4098082CA9FCD60EBF6B495EC0C17F8BDCEB90E6695F4EADF7"
+    },
+    {
+      "file": "src/engine/pkg/dvrip/xm_timeline_test.go",
+      "bytes": 3228,
+      "sha256": "A3CCB3CE6187E296F8E031BD72CDEF20ACB7F1041E7472242F23E0C916205942"
+    },
+    {
+      "file": "src/engine/pkg/dvrip/xm_video_test.go",
+      "bytes": 1146,
+      "sha256": "438408F4A2668A69AE77D4A7DB3534FBA0C70E791D739145AE5B216A3831441A"
+    },
+    {
+      "file": "src/engine/pkg/eseecloud/eseecloud.go",
+      "bytes": 3444,
+      "sha256": "DB5E82BEEBECBA0EE175DD61CC6F85339E15B4643EA97B42F560F29E76537005"
+    },
+    {
+      "file": "src/engine/pkg/expr/expr.go",
+      "bytes": 3622,
+      "sha256": "2F11174357DA2C24EE2E129247CE2A352022978888D050951CE776FD3013B4A8"
+    },
+    {
+      "file": "src/engine/pkg/expr/expr_test.go",
+      "bytes": 319,
+      "sha256": "52E975F7E7540C6C2C868ADE7CAC278ADAF8CB48FD6AA06AB1CAA426D31B1FEC"
+    },
+    {
+      "file": "src/engine/pkg/ffmpeg/ffmpeg.go",
+      "bytes": 2791,
+      "sha256": "0501C045DD295A67B9DF0B884E92057B4EEEE56E5D5F485E22899582F9F1C367"
+    },
+    {
+      "file": "src/engine/pkg/flussonic/flussonic.go",
+      "bytes": 3980,
+      "sha256": "2CED9555400A10AB447A1F3AF6245C55E92C22E93C2986DC46020C75A259078B"
+    },
+    {
+      "file": "src/engine/pkg/flv/amf/amf.go",
+      "bytes": 3971,
+      "sha256": "61392D4F536AEFD4C87E2D7EC035B8279DDA8901AC65F4339D9F90F7892ECA77"
+    },
+    {
+      "file": "src/engine/pkg/flv/amf/amf_test.go",
+      "bytes": 11346,
+      "sha256": "8F72C9BE08FF1CFE23C2980502DC7A3F63BE7850BE94A082D978857C0E56C547"
+    },
+    {
+      "file": "src/engine/pkg/flv/consumer.go",
+      "bytes": 1880,
+      "sha256": "1EA2B82ABC7AF3829A78D0EE7BC33797956850587126F84B9A64F5175C565B5E"
+    },
+    {
+      "file": "src/engine/pkg/flv/flv_test.go",
+      "bytes": 596,
+      "sha256": "33A7BA01220D143D18698676468AFDEAA519E1796C01D3D313B0A27E161C3E3C"
+    },
+    {
+      "file": "src/engine/pkg/flv/muxer.go",
+      "bytes": 3596,
+      "sha256": "94D4725C1C3FD9771C7F2DCCA0E3D84E4E66888C1F8931038DCC6FBAA549AF72"
+    },
+    {
+      "file": "src/engine/pkg/flv/producer.go",
+      "bytes": 6824,
+      "sha256": "EEC51D0EC32FBF2DFE610E38718451A20D336D1712AD6CEBDAE89FF63AC83EAB"
+    },
+    {
+      "file": "src/engine/pkg/gopro/discovery.go",
+      "bytes": 754,
+      "sha256": "F852310FBD10F1091203F44A2CEBBA5EA67C34C812BC83C2FC744FD56AFB650C"
+    },
+    {
+      "file": "src/engine/pkg/gopro/producer.go",
+      "bytes": 1959,
+      "sha256": "BAFF507C2DF1B96A2CA54D33BC09B9721A3118869BF298A8D04CBA14A9DDA059"
+    },
+    {
+      "file": "src/engine/pkg/h264/annexb/annexb.go",
+      "bytes": 3060,
+      "sha256": "CBB6D80EA89C87B78EB3665B3FE3088BB56FAAB68D739C99F437007D71BED310"
+    },
+    {
+      "file": "src/engine/pkg/h264/annexb/annexb_test.go",
+      "bytes": 15469,
+      "sha256": "D1A00ED3BFA675120BE6D05BE0B7EA9DBE8480F7956B72CFABD4189F253E8666"
+    },
+    {
+      "file": "src/engine/pkg/h264/avc.go",
+      "bytes": 2398,
+      "sha256": "249C8672296AA9A4F7C93F3151B830DD816BE055F699B3097CBE9056936126C0"
+    },
+    {
+      "file": "src/engine/pkg/h264/avcc.go",
+      "bytes": 2376,
+      "sha256": "29FDD53244ADDD299E03177738F8D2E13F6066585B301964AF5BC6409C3B1CC8"
+    },
+    {
+      "file": "src/engine/pkg/h264/h264.go",
+      "bytes": 3187,
+      "sha256": "1A792AECF09DD37EC5298FDCD30E68DC6DD0CFE243227ED268CD4CC763509824"
+    },
+    {
+      "file": "src/engine/pkg/h264/h264_test.go",
+      "bytes": 3092,
+      "sha256": "3D91C394E8EF3F757750520E091C062C2467022A313D4410D79C2CB1BBE471C4"
+    },
+    {
+      "file": "src/engine/pkg/h264/mpeg4.go",
+      "bytes": 2041,
+      "sha256": "D49FE2F251EF694D6CE9242EBA39A77FC788AA051131868CFB37E44F0C6D7831"
+    },
+    {
+      "file": "src/engine/pkg/h264/payloader.go",
+      "bytes": 4606,
+      "sha256": "24A013322BA7F2E26C237D8264FC0B52FDE8FBB60D5B6D0FAB1583D2B53D5443"
+    },
+    {
+      "file": "src/engine/pkg/h264/rtp.go",
+      "bytes": 3739,
+      "sha256": "689E033D395B82DB893DB453695BAEEC905C4BCE039BB71BD9830AA3EB732B71"
+    },
+    {
+      "file": "src/engine/pkg/h264/sps.go",
+      "bytes": 8616,
+      "sha256": "841778A8641C5828DB831D890CC534487725F950EE3DDF8784B4BE3C23D2EB64"
+    },
+    {
+      "file": "src/engine/pkg/h265/avc.go",
+      "bytes": 1090,
+      "sha256": "75F4764A4FD4CD190D9166F81019C05251DAF53C55A09C2338B7A87BC0F7BEBF"
+    },
+    {
+      "file": "src/engine/pkg/h265/avcc.go",
+      "bytes": 1407,
+      "sha256": "630E6E63F127A8F5F4DD74B8E74DA7AE63D70D32A5910417F241D8E3657FDB06"
+    },
+    {
+      "file": "src/engine/pkg/h265/h265_test.go",
+      "bytes": 736,
+      "sha256": "4230A80A890B2150172895A0C233A1BA89B9C0064CFA9E332BD65C373EB39053"
+    },
+    {
+      "file": "src/engine/pkg/h265/helper.go",
+      "bytes": 1330,
+      "sha256": "F3EAA8E7C26691FCB46201258637865A631E53252D444CE2E14DA213E5A5CB02"
+    },
+    {
+      "file": "src/engine/pkg/h265/mpeg4.go",
+      "bytes": 2161,
+      "sha256": "BDE6C5AA0012CDA75875593A6D57ABD6076B6B23DF3186C07153F9B7A6E40045"
+    },
+    {
+      "file": "src/engine/pkg/h265/payloader.go",
+      "bytes": 7824,
+      "sha256": "5B5DB07DB9CE02BE34E64D4AD205CDF128B0E3CB8C0F6C2BCFB6081D4A26ACD5"
+    },
+    {
+      "file": "src/engine/pkg/h265/rtp.go",
+      "bytes": 5180,
+      "sha256": "067E5C6C2EC576E0FD76A07D291E002242A295C1DDDA38CB7C50F99D4A44A175"
+    },
+    {
+      "file": "src/engine/pkg/h265/sps.go",
+      "bytes": 3080,
+      "sha256": "A758165FC6974DF04DB074DB97846C791FFA32CE95D4424B247EC1A9C5EFA3FA"
+    },
+    {
+      "file": "src/engine/pkg/hap/accessory.go",
+      "bytes": 3505,
+      "sha256": "69A43AA8F7694BE12D5EC3FEBD407A1DC055A604E3E034E0FE48937BDA3CDCF9"
+    },
+    {
+      "file": "src/engine/pkg/hap/camera/accessory.go",
+      "bytes": 3556,
+      "sha256": "2C4773BEA89873E986B6711617033BCE28B74884D2E1E7C6DDE1D952E5B17085"
+    },
+    {
+      "file": "src/engine/pkg/hap/camera/accessory_test.go",
+      "bytes": 7354,
+      "sha256": "9DB422A73B9EF1F22B9C892C109DF2C0A12E2F6E8540C3A4AD82E4E2B123DE89"
+    },
+    {
+      "file": "src/engine/pkg/hap/camera/ch114_supported_video.go",
+      "bytes": 1268,
+      "sha256": "23397D968D106FA0246CC1A606A78BF70A058D7974A9B0F6D7A4A7FDF29273BA"
+    },
+    {
+      "file": "src/engine/pkg/hap/camera/ch115_supported_audio.go",
+      "bytes": 1307,
+      "sha256": "9D2073799EFF8A251A130771EE3B79959521D97EC4152A7ABA7C083A6B9D6842"
+    },
+    {
+      "file": "src/engine/pkg/hap/camera/ch116_supported_rtp.go",
+      "bytes": 279,
+      "sha256": "0E97B6A26DF30BAAA320D01DA4418D99BDDF8055D867E7A7D0ACBE7EBA9DD044"
+    },
+    {
+      "file": "src/engine/pkg/hap/camera/ch117_selected_stream.go",
+      "bytes": 827,
+      "sha256": "C97E606B59086BBD64DA658BD81EBC953C1C32AB0FA9C2E77DE547F386DF2506"
+    },
+    {
+      "file": "src/engine/pkg/hap/camera/ch118_setup_endpoints.go",
+      "bytes": 896,
+      "sha256": "CBBA410AF133B8EDD0D5251220905D8F22E58E8EFAC5D348A09DFF83C3BFE844"
+    },
+    {
+      "file": "src/engine/pkg/hap/camera/ch120_streaming_status.go",
+      "bytes": 240,
+      "sha256": "05FE6515A5FA8934CE6264BD900DF967D07BEB4A00987DF7A651A2EBE3805A61"
+    },
+    {
+      "file": "src/engine/pkg/hap/camera/ch130_data_stream_transport.go",
+      "bytes": 267,
+      "sha256": "59A1021507B9C2D0476439E3047ED5B82FE153648407E684F3C8B128F7B014B3"
+    },
+    {
+      "file": "src/engine/pkg/hap/camera/ch131_data_stream.go",
+      "bytes": 448,
+      "sha256": "2CB9564472A603E26D190743CCC8188ABDC219615027ADC5AC27996D27546F48"
+    },
+    {
+      "file": "src/engine/pkg/hap/camera/ch205.go",
+      "bytes": 466,
+      "sha256": "69393A9E94D4A4B962A69EBB08548A8AF9F9062EA5C1F781515C476A68A3C1C2"
+    },
+    {
+      "file": "src/engine/pkg/hap/camera/ch206.go",
+      "bytes": 580,
+      "sha256": "E4C6B7949357BB81EB7AE74D4145907011C493B79412C97517D886DB4B644CE9"
+    },
+    {
+      "file": "src/engine/pkg/hap/camera/ch207.go",
+      "bytes": 542,
+      "sha256": "F5FCD9A313F2BDD5E5995688CBC74FBFA369B3CD955E62193FAA992F45663348"
+    },
+    {
+      "file": "src/engine/pkg/hap/camera/ch209.go",
+      "bytes": 317,
+      "sha256": "CD3199AFE759E547CEE6DBC5D8DD2CAB39EF5CB5B3EECD75B37CE32A93A7A15F"
+    },
+    {
+      "file": "src/engine/pkg/hap/camera/stream.go",
+      "bytes": 4397,
+      "sha256": "709505DDD74C608C44674687CF7669F180964C2A951F3D729223DC4D6A2D0DA2"
+    },
+    {
+      "file": "src/engine/pkg/hap/chacha20poly1305/chacha20poly1305.go",
+      "bytes": 1326,
+      "sha256": "13D8085048B4D845ED8985047C2877C647C8621A84B8C3C5B401FB5AC31F41CA"
+    },
+    {
+      "file": "src/engine/pkg/hap/character.go",
+      "bytes": 3035,
+      "sha256": "D7E1FB81EB6A2BB4011EFE7C8B20CBE9DAE0E9EED3F675A9ACB1745A28AE4D00"
+    },
+    {
+      "file": "src/engine/pkg/hap/client.go",
+      "bytes": 8257,
+      "sha256": "3DB245E0156A11367F688AAEA1BC2A524287766962621B2402E5A31D3FB7EC7C"
+    },
+    {
+      "file": "src/engine/pkg/hap/client_http.go",
+      "bytes": 2137,
+      "sha256": "5068D0D7FB7063DA57AF32BF5B8E4D20A6EC3E8592BBED1E1D73D2114A2901A6"
+    },
+    {
+      "file": "src/engine/pkg/hap/client_pairing.go",
+      "bytes": 9509,
+      "sha256": "37D6857C292257D804271A5B26397A31934E142CAE0C74F3F8D1D5CB914E4288"
+    },
+    {
+      "file": "src/engine/pkg/hap/conn.go",
+      "bytes": 3303,
+      "sha256": "924EECB0080EBAEB0A287BA89EF5FFC160FEDA7F9459FCCA54FD74F5F9F9025B"
+    },
+    {
+      "file": "src/engine/pkg/hap/curve25519/curve25519.go",
+      "bytes": 411,
+      "sha256": "A000E84D27AEC8C047B6B09BDC555894D102276F11354EE991CD464D168A4817"
+    },
+    {
+      "file": "src/engine/pkg/hap/ed25519/ed25519.go",
+      "bytes": 494,
+      "sha256": "710D793BA39A9C21D76A32D0BBBD86B6CE95495117786CD418ABAD7C9B8B6FEE"
+    },
+    {
+      "file": "src/engine/pkg/hap/hds/hds.go",
+      "bytes": 3380,
+      "sha256": "9B6BAB9F007BB7324ADC9FEFA8715A846B9D80D9EECA55F8ACE9576A7DF3F954"
+    },
+    {
+      "file": "src/engine/pkg/hap/hds/hds_test.go",
+      "bytes": 657,
+      "sha256": "EFE8E6F1EEA93B1DE27A8FF9764CEC4B26FCCD10E63BA9908087780F5B0724F5"
+    },
+    {
+      "file": "src/engine/pkg/hap/helpers.go",
+      "bytes": 3268,
+      "sha256": "D89EE4ADAA328BC8E8DC08DA9C1612DD49DAF40D22B22080413E530148529C82"
+    },
+    {
+      "file": "src/engine/pkg/hap/hkdf/hkdf.go",
+      "bytes": 276,
+      "sha256": "6892822C9B77E4548BB80EA17C54C820E742115415A2077FC9056BB40DCD8B2A"
+    },
+    {
+      "file": "src/engine/pkg/hap/server.go",
+      "bytes": 9238,
+      "sha256": "B65D03B7F7FBF02E6E28CB8CDB51BE849FCD3F28B8DCD444AD8B7845606BC929"
+    },
+    {
+      "file": "src/engine/pkg/hap/setup/setup.go",
+      "bytes": 773,
+      "sha256": "A96F497A0DD5643F25C3B499FB39C2699D94FBDC5FF25ECFE1BB99578A129DBB"
+    },
+    {
+      "file": "src/engine/pkg/hap/setup/setup_test.go",
+      "bytes": 325,
+      "sha256": "FBE618078F1E684DCADE4C32CB65F6E50E6EAB271A12872ECD43EE0D631B6A48"
+    },
+    {
+      "file": "src/engine/pkg/hap/tlv8/tlv8.go",
+      "bytes": 8066,
+      "sha256": "E4D61D766654C0BBA3AA7C30EA1A91733C27756E61A99BDB00463C2F2C7FA14E"
+    },
+    {
+      "file": "src/engine/pkg/hap/tlv8/tlv8_test.go",
+      "bytes": 2846,
+      "sha256": "CBA2A32C56FEB3846258B9070CECE56C92B6E666790AA3493E226B45CA056F0E"
+    },
+    {
+      "file": "src/engine/pkg/hass/api.go",
+      "bytes": 3192,
+      "sha256": "4731DBCD1776867323F18A20B529FCDCD7062D7548579EAC6AAF4BB42E152E13"
+    },
+    {
+      "file": "src/engine/pkg/hass/client.go",
+      "bytes": 2448,
+      "sha256": "1623A7509313837D4F4344F43770D1A181872FB6E2D7C3FA779F802C761A6718"
+    },
+    {
+      "file": "src/engine/pkg/hls/producer.go",
+      "bytes": 371,
+      "sha256": "4D4127C2C835F08484398393515908F554160755A1A96233578B69B67AA654A0"
+    },
+    {
+      "file": "src/engine/pkg/hls/reader.go",
+      "bytes": 2939,
+      "sha256": "675596631C5F96618AF5475D5F76C1BC9CFA781F0E5757DC22C91790EECF71EC"
+    },
+    {
+      "file": "src/engine/pkg/homekit/consumer.go",
+      "bytes": 5142,
+      "sha256": "451EBA9C8E42BF42A1CD8E0284CF381456D758394839FCBA09F139476B9FAAE2"
+    },
+    {
+      "file": "src/engine/pkg/homekit/helpers.go",
+      "bytes": 3679,
+      "sha256": "BCC366013AEE6DF71D1D47F0EE5DD056FB61398A450CCB27BA3F253286E12F13"
+    },
+    {
+      "file": "src/engine/pkg/homekit/log/debug.go",
+      "bytes": 952,
+      "sha256": "CA02EA7C78F06D8CC6E365F2CE064AC085811FB7D0E349841D5671D146362DBA"
+    },
+    {
+      "file": "src/engine/pkg/homekit/producer.go",
+      "bytes": 5022,
+      "sha256": "AA488AE664AB90C1F67D8E2DBB10BAE658293DB1DA9550F56106E26D9C327371"
+    },
+    {
+      "file": "src/engine/pkg/homekit/proxy.go",
+      "bytes": 4773,
+      "sha256": "85936F047653F745DCFF190251A3CAC7837B92069CC875297569734073863020"
+    },
+    {
+      "file": "src/engine/pkg/homekit/server.go",
+      "bytes": 4365,
+      "sha256": "8532C614B22CE12E89EE3FC66AC929050CDA01C17BD333C9C3B9FE62405253F2"
+    },
+    {
+      "file": "src/engine/pkg/image/producer.go",
+      "bytes": 1546,
+      "sha256": "AE915F75EB202EEDDF0D8B821B4B2A719B7BECBDA5F25CA394073CCE8848D8B7"
+    },
+    {
+      "file": "src/engine/pkg/ioctl/ioctl.go",
+      "bytes": 607,
+      "sha256": "326EF00841F0FACEB04FD07C4905433CAAC2703374656B8EDE6FA5EB8D5DF488"
+    },
+    {
+      "file": "src/engine/pkg/ioctl/ioctl_be.go",
+      "bytes": 88,
+      "sha256": "37E528C75B30727248CB712F9A88061178653D76450ADB432505294ADA1EB6DD"
+    },
+    {
+      "file": "src/engine/pkg/ioctl/ioctl_le.go",
+      "bytes": 66,
+      "sha256": "D17F32BC2161322161DDC27864E5F09F6F58A897F81270FECF909F1363B04A7B"
+    },
+    {
+      "file": "src/engine/pkg/ioctl/ioctl_linux.go",
+      "bytes": 240,
+      "sha256": "E255E5738F2086535AFA8DB8094C3BE75AD7FEEE31CBDF468FC99AE8CB433259"
+    },
+    {
+      "file": "src/engine/pkg/ioctl/ioctl_test.go",
+      "bytes": 296,
+      "sha256": "2EF6B42C7921D1A38840F1EF1DB764511667EE06EC012259250D2719CF38C54E"
+    },
+    {
+      "file": "src/engine/pkg/isapi/backchannel.go",
+      "bytes": 1287,
+      "sha256": "4DD95009B2FD87D9DBCD5FAE6DD2E1BDEB7067FDECEABCABD0BFC4384301B717"
+    },
+    {
+      "file": "src/engine/pkg/isapi/client.go",
+      "bytes": 3055,
+      "sha256": "A94F8B00CB642399128AAC58299E4B6643AEE26C5D482B6619286658DA51BBB1"
+    },
+    {
+      "file": "src/engine/pkg/iso/atoms.go",
+      "bytes": 9183,
+      "sha256": "7D2DF673300F669A0DEEA523900D90900BD6DD678CD6D5A2FC1CF53C9971D396"
+    },
+    {
+      "file": "src/engine/pkg/iso/codecs.go",
+      "bytes": 4804,
+      "sha256": "730E89A8FAEBF921AB4AAE52D091F2F7DC6235BE826E0EDB0428C7FD560963A8"
+    },
+    {
+      "file": "src/engine/pkg/iso/iso.go",
+      "bytes": 1706,
+      "sha256": "DFA3353B54B63936FF745B8CD003C5EB127248A7F93EFFB29A462D79BF9BACC9"
+    },
+    {
+      "file": "src/engine/pkg/iso/reader.go",
+      "bytes": 4095,
+      "sha256": "CA3488B481F7BBBCC77F1CD75C574163B714EF24808B2183CD6A77ED34ECF2B3"
+    },
+    {
+      "file": "src/engine/pkg/ivideon/ivideon.go",
+      "bytes": 3786,
+      "sha256": "FDEDF5D6E8ADECA16F04DF7D2A65340C2BB81FA04D8052B659707E9486E0DF8A"
+    },
+    {
+      "file": "src/engine/pkg/kasa/producer.go",
+      "bytes": 3999,
+      "sha256": "668E78B42AD16AD4BADE3A6085D569C330BB83055EDBC5C81126C5E90EE18DEF"
+    },
+    {
+      "file": "src/engine/pkg/magic/bitstream/producer.go",
+      "bytes": 1749,
+      "sha256": "C33ABA4D1C378C1965B1F1E144BC40087FB93BC9467E99DE65CB6B2743A58E07"
+    },
+    {
+      "file": "src/engine/pkg/magic/keyframe.go",
+      "bytes": 2487,
+      "sha256": "A36D6CBC395B74D12516037CD4298064DF5152A37A754ECF43C1A3437C6CF7BC"
+    },
+    {
+      "file": "src/engine/pkg/magic/mjpeg/producer.go",
+      "bytes": 1400,
+      "sha256": "7000FF6DD496565566FB8015C53B2797895477427853375FBA5193F2F86B5699"
+    },
+    {
+      "file": "src/engine/pkg/magic/producer.go",
+      "bytes": 1436,
+      "sha256": "E3AF6E32B7C4B1667A831F4F96178C456E46E9673356D9337DC5B7A40F169A53"
+    },
+    {
+      "file": "src/engine/pkg/mdns/client.go",
+      "bytes": 8522,
+      "sha256": "AD577499C4814ACF41148BF73377915C5CA61ABD4C3201EDE1F494786C1A8417"
+    },
+    {
+      "file": "src/engine/pkg/mdns/mdns_test.go",
+      "bytes": 372,
+      "sha256": "491FEDEAA4DB170BBAD1F370B13F26E5B7EDF84BBEE0BF6C4F6C7CAD66C81119"
+    },
+    {
+      "file": "src/engine/pkg/mdns/server.go",
+      "bytes": 3457,
+      "sha256": "51551158522E72C136D8C806735086D533728145EF7D73AACDC5303C571BDC71"
+    },
+    {
+      "file": "src/engine/pkg/mdns/syscall.go",
+      "bytes": 403,
+      "sha256": "8D81409A890E85E32C5A6134010E5A1D9A58AED9B1BF169B5E16A27AF0839599"
+    },
+    {
+      "file": "src/engine/pkg/mdns/syscall_bsd.go",
+      "bytes": 772,
+      "sha256": "5EEA37C8D35CDFC0B489FBC6CFE52FED369B40C2FD51927B270072AED2A48077"
+    },
+    {
+      "file": "src/engine/pkg/mdns/syscall_windows.go",
+      "bytes": 355,
+      "sha256": "8D95C99A4896907EB1E6D55648A435267CF6B96047BE013AA2956E37CC1EDF10"
+    },
+    {
+      "file": "src/engine/pkg/mjpeg/consumer.go",
+      "bytes": 1188,
+      "sha256": "A776E65F31E7833806C3C929C7A22F14998BCAB202E97D293E93F27EE06E9564"
+    },
+    {
+      "file": "src/engine/pkg/mjpeg/helpers.go",
+      "bytes": 2322,
+      "sha256": "606753B59E79A449BED71736779C7BE18AD2FC590F54F47D3EB5F8013DA2CB55"
+    },
+    {
+      "file": "src/engine/pkg/mjpeg/jpeg.go",
+      "bytes": 277,
+      "sha256": "EAB407B45A5A97A003539DF288AB7A306B93BD02039964CAC42963023AD1174E"
+    },
+    {
+      "file": "src/engine/pkg/mjpeg/mjpeg_test.go",
+      "bytes": 212,
+      "sha256": "B3657E60BC4F077054B45DA76030AE63D5BD71EBE68B55F6441B29C125A73DD3"
+    },
+    {
+      "file": "src/engine/pkg/mjpeg/rfc2435.go",
+      "bytes": 5761,
+      "sha256": "E653F916E6EF7687A8F114E00F361762BBF1B90EF4EAAFF932A93CB4B1D45E37"
+    },
+    {
+      "file": "src/engine/pkg/mjpeg/rtp.go",
+      "bytes": 4475,
+      "sha256": "421AE53B81AB31C2ADCCEDC6CAD249626CB3C1C9A7F4CEBFD7D84172707A9CD1"
+    },
+    {
+      "file": "src/engine/pkg/mjpeg/writer.go",
+      "bytes": 856,
+      "sha256": "5DFCB85C7B3EB0CF20892ED606C41177432367AC750F766EF21F3D1316CF8BE6"
+    },
+    {
+      "file": "src/engine/pkg/mp4/consumer.go",
+      "bytes": 3951,
+      "sha256": "61A85061645508866911455E03112A78D83B362FB030E66812BF6AF7B1724159"
+    },
+    {
+      "file": "src/engine/pkg/mp4/demuxer.go",
+      "bytes": 2332,
+      "sha256": "EBA6DE7579CE5891501D991432B770CE5A27A808F363A82B677A5B2CD3B595F1"
+    },
+    {
+      "file": "src/engine/pkg/mp4/helpers.go",
+      "bytes": 3685,
+      "sha256": "BB2645CFCF848E8A663F37E83256C52BF7D5810D98821DFDAB1269A15488EBC4"
+    },
+    {
+      "file": "src/engine/pkg/mp4/keyframe.go",
+      "bytes": 2139,
+      "sha256": "40BEA3B8FF2FE452F071CC35EDFF249C007B144E4C8F7DDB34964FA46AD30B12"
+    },
+    {
+      "file": "src/engine/pkg/mp4/mime.go",
+      "bytes": 853,
+      "sha256": "EECB80BDA48B5AF9CD91DD1A76335393082E889F958D3AD2BA692E621D3D04BC"
+    },
+    {
+      "file": "src/engine/pkg/mp4/muxer.go",
+      "bytes": 4399,
+      "sha256": "B7D3BC94974314B8A6148C6E8ACEC304D74DF9B3467E88726B5E39E83C46677D"
+    },
+    {
+      "file": "src/engine/pkg/mpegts/checksum.go",
+      "bytes": 3465,
+      "sha256": "BD9502A3B3D1C323CC50E521B2500EA27EFE4F4010B43A4C668755079AD38491"
+    },
+    {
+      "file": "src/engine/pkg/mpegts/consumer.go",
+      "bytes": 2755,
+      "sha256": "7AF43FB4C408F6928F721B52AEE2A1C3A592221F708CAE016ED5DE0B506FE117"
+    },
+    {
+      "file": "src/engine/pkg/mpegts/demuxer.go",
+      "bytes": 9834,
+      "sha256": "C8F5CFE6E7F5503C9FBE539C81B9C70C064D14D3760DFF2CC26C7667C7EF4670"
+    },
+    {
+      "file": "src/engine/pkg/mpegts/muxer.go",
+      "bytes": 5840,
+      "sha256": "CDFE479F0CBD6D03D74815883C6295B93FE383E997EA1316F24DA4B28535A261"
+    },
+    {
+      "file": "src/engine/pkg/mpegts/opus.go",
+      "bytes": 1381,
+      "sha256": "46AE45E1AB39D356500C35FADFAADA361C558D4E0F0E2DF473B3F24A46A402BC"
+    },
+    {
+      "file": "src/engine/pkg/mpegts/producer.go",
+      "bytes": 3674,
+      "sha256": "68BF20CEA038296B16D1882779AA036CCDCC6B78317884B7E0F2BB89CB682FE7"
+    },
+    {
+      "file": "src/engine/pkg/mpjpeg/multipart.go",
+      "bytes": 1056,
+      "sha256": "87FB03EA6234D3BDE5E948BB58B28316C5BD4A16A8B57FD7BD707D498F8FE4C0"
+    },
+    {
+      "file": "src/engine/pkg/mpjpeg/producer.go",
+      "bytes": 1089,
+      "sha256": "8811E99BC4B9B7E3E7AF5CBD830D83D9E8151E54A68DB36A24B44DF79B7331D0"
+    },
+    {
+      "file": "src/engine/pkg/mqtt/client.go",
+      "bytes": 2048,
+      "sha256": "D9F534BF504C7B27AD289DB553DB1F8C5870EE46F6A349BB6A5479BB3874DE4B"
+    },
+    {
+      "file": "src/engine/pkg/mqtt/message.go",
+      "bytes": 2141,
+      "sha256": "68505FE4DD9FFA46FD2619684531DE4EBCAC45F976263DCAEB75337E249510D8"
+    },
+    {
+      "file": "src/engine/pkg/multitrans/client.go",
+      "bytes": 4681,
+      "sha256": "16AFC4CAA16B51469DBEC8B9D5BC5CAD9E10CA66FF3F67AB3F70E5D529E49159"
+    },
+    {
+      "file": "src/engine/pkg/nest/api.go",
+      "bytes": 12154,
+      "sha256": "D937EF940D225015189C32B155EE20960334BFB324106C9AD9548BF005A789CA"
+    },
+    {
+      "file": "src/engine/pkg/nest/client.go",
+      "bytes": 4533,
+      "sha256": "BB0A6D2006015816F7D4C1C2403DD7E40E08CF0B932F145BBDA6399A948A3B6C"
+    },
+    {
+      "file": "src/engine/pkg/ngrok/ngrok.go",
+      "bytes": 1204,
+      "sha256": "17CE7500C0F41FBC34696F6D8737C1BC8FE0690AFCD7D9D652CD2E12E47DB6E6"
+    },
+    {
+      "file": "src/engine/pkg/onvif/client.go",
+      "bytes": 4563,
+      "sha256": "FC523C62BAC62CB6A12FF9FDE8EB752D41BE3721457C25BD3B6463BA6CDD7B0C"
+    },
+    {
+      "file": "src/engine/pkg/onvif/envelope.go",
+      "bytes": 2057,
+      "sha256": "6DE78D351FD43C112DBE180B56690DDA8A06CB94AC326E5B6A7F0559921A3BED"
+    },
+    {
+      "file": "src/engine/pkg/onvif/helpers.go",
+      "bytes": 3587,
+      "sha256": "1FE6E4935027BFAF84AB5F5382808FC63C8FEAA1A0809B50F47750EC643B2807"
+    },
+    {
+      "file": "src/engine/pkg/onvif/onvif_test.go",
+      "bytes": 14197,
+      "sha256": "7AF4D1DE510CA0FC07F185228467FF84D509AA5E37B245DCABB85E64A303D3D8"
+    },
+    {
+      "file": "src/engine/pkg/onvif/server.go",
+      "bytes": 12043,
+      "sha256": "8D2ACD9BE56451DB67608665E8BCFFCF4CE04A96EB7B0D085D450343232E5F2A"
+    },
+    {
+      "file": "src/engine/pkg/opus/homekit.go",
+      "bytes": 2836,
+      "sha256": "3DB0FDA1EFB58AFDB74AC6424FE2600276864474680C19DDE44561D6E15632E5"
+    },
+    {
+      "file": "src/engine/pkg/opus/opus.go",
+      "bytes": 2134,
+      "sha256": "8DFA9E55AC9A965C5AD78BEBB792E08F91E86C2FA6B6A1F4CE70D1C9F96B2F70"
+    },
+    {
+      "file": "src/engine/pkg/pcm/backchannel.go",
+      "bytes": 1482,
+      "sha256": "45C3AA394D9FFD6A454C761A4D09E39321AB9C14B7C33FD9951554B9D3CC65B5"
+    },
+    {
+      "file": "src/engine/pkg/pcm/flac.go",
+      "bytes": 3664,
+      "sha256": "1EC7F804D0B558B37C80DFA11E44BB3086430CE5E1BBFE45AF0FB023BF388198"
+    },
+    {
+      "file": "src/engine/pkg/pcm/handlers.go",
+      "bytes": 2487,
+      "sha256": "CC7333C3D16F739E38A5FCDB0A7908CD05533D144A5998527154C07D721D8BB5"
+    },
+    {
+      "file": "src/engine/pkg/pcm/pcm.go",
+      "bytes": 4243,
+      "sha256": "395EB98C9C8E6CA9EFA438D3DC1347874858BF72854B9F66D2B13844B3239C98"
+    },
+    {
+      "file": "src/engine/pkg/pcm/pcm_test.go",
+      "bytes": 2754,
+      "sha256": "47F5B54B093CFD95B96A092282205E443E2AFBD6B5672C174A01E6F2BC3128C4"
+    },
+    {
+      "file": "src/engine/pkg/pcm/pcma.go",
+      "bytes": 809,
+      "sha256": "765B2C510239BC8C0F5C523ABFDD543137DD77A7A30397E342E1C8C167FAEC24"
+    },
+    {
+      "file": "src/engine/pkg/pcm/pcmu.go",
+      "bytes": 800,
+      "sha256": "5DADCF540355597F13C4275BF7949EBA8D7D84376891D46F4EF354FFFB58AC0C"
+    },
+    {
+      "file": "src/engine/pkg/pcm/producer.go",
+      "bytes": 879,
+      "sha256": "5E18DF0EF23CAE021BF0E1B16FE761F04DCA52A6F3DD9464F33D04A216418D83"
+    },
+    {
+      "file": "src/engine/pkg/pcm/producer_sync.go",
+      "bytes": 1620,
+      "sha256": "99A795E1D036D0B28B7EA81F875DCEF956AA9FCFDAA5D97A4A48ED916989CD80"
+    },
+    {
+      "file": "src/engine/pkg/pcm/s16le/s16le.go",
+      "bytes": 680,
+      "sha256": "DDBDF877D0D4355EC7C01EF064A13B4D9FAF609662F4AD11AD5E87C0BF897321"
+    },
+    {
+      "file": "src/engine/pkg/pcm/v1/pcm.go",
+      "bytes": 5602,
+      "sha256": "1836D47B2C2602DC81E858676C9C8A3F3103431D58B78D80BC596FF4D49B7C9D"
+    },
+    {
+      "file": "src/engine/pkg/pcm/v1/pcm_test.go",
+      "bytes": 848,
+      "sha256": "4D17E08BB9C999A8227CABAEFFD7BBBBDCA3393CEB2C09E5F431E7912E97EE8F"
+    },
+    {
+      "file": "src/engine/pkg/pinggy/pinggy.go",
+      "bytes": 2602,
+      "sha256": "46590FB42DB566F49205D224A0B6621A7C624C9558EB62CF322C1A4B03965D0B"
+    },
+    {
+      "file": "src/engine/pkg/probe/consumer.go",
+      "bytes": 1067,
+      "sha256": "28147BBE8A4E952682EECD4DCC28C7A4F33531763A8F0FF54CE5A5289A20313E"
+    },
+    {
+      "file": "src/engine/pkg/ring/api.go",
+      "bytes": 19758,
+      "sha256": "E90E84F6F14F1976EC9F1417139D7965C725638243F5B51A9A1F5632CA61C61B"
+    },
+    {
+      "file": "src/engine/pkg/ring/client.go",
+      "bytes": 7402,
+      "sha256": "9C98BA78A19EA755C123B72EACFC33812D8830159E0707DE1608EA4ABC356E30"
+    },
+    {
+      "file": "src/engine/pkg/ring/snapshot.go",
+      "bytes": 1175,
+      "sha256": "F6C9982D8F391878AD1FEA85C2D9E6FEF363F99540A14CA0CAC5A73B2A7A8219"
+    },
+    {
+      "file": "src/engine/pkg/ring/ws.go",
+      "bytes": 5008,
+      "sha256": "9504E82A8A440AB7E37396E69657EFECF5220EAACD1E9C10B535E5136DE292A6"
+    },
+    {
+      "file": "src/engine/pkg/roborock/api.go",
+      "bytes": 3683,
+      "sha256": "6E3FDA13673039E40DE9044B6B3D1E6F6089C294000D70AC4F2B505E89EA0BD0"
+    },
+    {
+      "file": "src/engine/pkg/roborock/client.go",
+      "bytes": 7788,
+      "sha256": "36661D54F06D51CB2EA1E0D4158F54854AD4A76CB66C1225382CDEAEE647F266"
+    },
+    {
+      "file": "src/engine/pkg/roborock/iot/client.go",
+      "bytes": 3338,
+      "sha256": "BD947D3AAB78118914C70E2AD22AF34E77BCCE2D66D018A252782AB10D2CD63E"
+    },
+    {
+      "file": "src/engine/pkg/roborock/iot/crypto.go",
+      "bytes": 2714,
+      "sha256": "AA180745F45715C2C72D272933474B15084B3C708479C4284D2C183A17C1B6A4"
+    },
+    {
+      "file": "src/engine/pkg/roborock/producer.go",
+      "bytes": 904,
+      "sha256": "A7EAEFAD934519C4266C68690291445A8A99CB8695494E7DE4B2AA20539FC859"
+    },
+    {
+      "file": "src/engine/pkg/rtmp/client.go",
+      "bytes": 2829,
+      "sha256": "51D36A3631D63A029ECF3CA86F5CDAB18BBF825EE46F5619ACC4B6BFEFF79F0C"
+    },
+    {
+      "file": "src/engine/pkg/rtmp/conn.go",
+      "bytes": 8138,
+      "sha256": "3C7DD3BB3C80A99BA2D39E03DB48B1791263A2D0901B5209A395B3FA6E2F5CD2"
+    },
+    {
+      "file": "src/engine/pkg/rtmp/flv.go",
+      "bytes": 1991,
+      "sha256": "D7C470F37FDF0C2D4CA91C17291FB295D13F26C8BF40F657A874AD8A8568292F"
+    },
+    {
+      "file": "src/engine/pkg/rtmp/server.go",
+      "bytes": 3928,
+      "sha256": "A79A81A462C959F99DDAE313E4F908EF32857D207EBF1606DA92D72B1628ABFB"
+    },
+    {
+      "file": "src/engine/pkg/rtsp/client.go",
+      "bytes": 9965,
+      "sha256": "31D7520F98478F37E222A2ADBBDDC73BDD1EA61605B58790E27B00FE183F10B5"
+    },
+    {
+      "file": "src/engine/pkg/rtsp/client_test.go",
+      "bytes": 1881,
+      "sha256": "5F5828DDEA56E4FB9CE934C0B3F0C26D875F83F2F69E5AD7DC53D1DAC7F9BC7A"
+    },
+    {
+      "file": "src/engine/pkg/rtsp/conn.go",
+      "bytes": 7977,
+      "sha256": "AD94C2B393C45351675BD4C6A3C03F47855C8DB68B590F34027FAECEB21B7708"
+    },
+    {
+      "file": "src/engine/pkg/rtsp/consumer.go",
+      "bytes": 4993,
+      "sha256": "8980B0F6B6279926DA9CDA24CF001776260A032FEF37110D494648B154C6D247"
+    },
+    {
+      "file": "src/engine/pkg/rtsp/helpers.go",
+      "bytes": 3802,
+      "sha256": "D6606B4F27295F7EE54C756C81145D58BEF5655EA0A10CADB10B091ADE996D24"
+    },
+    {
+      "file": "src/engine/pkg/rtsp/producer.go",
+      "bytes": 2647,
+      "sha256": "0D1AF99ACEC119190E1C532302ABD0980949342CBEF77C6F76B307B3B91909E0"
+    },
+    {
+      "file": "src/engine/pkg/rtsp/rtsp_test.go",
+      "bytes": 7038,
+      "sha256": "C5202D0A85B8F210283EB1A7E0C74C5D9D4F48D50C92DA7B159FFF53706FCA85"
+    },
+    {
+      "file": "src/engine/pkg/rtsp/server.go",
+      "bytes": 5711,
+      "sha256": "DBF77DB8692C729AC2D43BE99F323E6526D5F3E8FAA89FA367542BB7FBF3F09A"
+    },
+    {
+      "file": "src/engine/pkg/rtsp/xm_sequence_test.go",
+      "bytes": 2674,
+      "sha256": "CEC069E278E97C2740261B2D408BC1B01D2693C3E8D4EE173866EEE607F28809"
+    },
+    {
+      "file": "src/engine/pkg/shell/command.go",
+      "bytes": 996,
+      "sha256": "0F80E64FD5DEE006B6E41167D16C932A30948F000A2956EB1821EB692076DBF9"
+    },
+    {
+      "file": "src/engine/pkg/shell/procattr.go",
+      "bytes": 86,
+      "sha256": "9E90DEFE75C8A24C5031AEA41BE4B3FF7D34F49C335CF95C536709CF6D501DAB"
+    },
+    {
+      "file": "src/engine/pkg/shell/procattr_linux.go",
+      "bytes": 151,
+      "sha256": "3118AF781E52F41940FC138DDF9EDBE4F2F6C0C0257E9F8849115B9CBD4FB718"
+    },
+    {
+      "file": "src/engine/pkg/shell/shell.go",
+      "bytes": 727,
+      "sha256": "C7D9F0E64AA2284B4498BD4F422BAFD4B1C77DBABF5B5333D5300324B9B62576"
+    },
+    {
+      "file": "src/engine/pkg/shell/shell_test.go",
+      "bytes": 463,
+      "sha256": "D88E82296D804B8E52755565F9228E484D0B3B7734C9E63918EB34F387CDC510"
+    },
+    {
+      "file": "src/engine/pkg/srtp/server.go",
+      "bytes": 1983,
+      "sha256": "53221025C6E20BE7752F243EDB1BC240C096AC8DD5ABC75EC892D068C49FEAE7"
+    },
+    {
+      "file": "src/engine/pkg/srtp/session.go",
+      "bytes": 3151,
+      "sha256": "9A178BD9E3ED259B049FE44B8A85DFA31DE434D66AF0E3835CE00807D955E820"
+    },
+    {
+      "file": "src/engine/pkg/tapo/backchannel.go",
+      "bytes": 1585,
+      "sha256": "39DA1846DC370B3A51B0A1C8E1CDDEBD571519F88346C3CAC6D7EC3F8F718EE8"
+    },
+    {
+      "file": "src/engine/pkg/tapo/client.go",
+      "bytes": 9293,
+      "sha256": "9DC4A320D8370AD716839B47CA419D62CEF1EB49266DD150D827E34E49421953"
+    },
+    {
+      "file": "src/engine/pkg/tapo/producer.go",
+      "bytes": 1976,
+      "sha256": "67CEB52420C74A4512E220F9F3459197BCD85E8BADA5DF6B9E6F9C9AF5FC1914"
+    },
+    {
+      "file": "src/engine/pkg/tcp/auth.go",
+      "bytes": 2659,
+      "sha256": "B7D5DA0795636649A37679606E9D4A84E10ECF931F558667DD5F78BC3EFA89AA"
+    },
+    {
+      "file": "src/engine/pkg/tcp/dial.go",
+      "bytes": 1218,
+      "sha256": "39F3DC88F425EC9868B165CA9B1690EC0D18A5010A9604E78EE7103C27B5522E"
+    },
+    {
+      "file": "src/engine/pkg/tcp/request.go",
+      "bytes": 4347,
+      "sha256": "4FE8656BF235B42B9E06F73C8380CCB8E7A557E83F019B8ED119F7406A334380"
+    },
+    {
+      "file": "src/engine/pkg/tcp/textproto.go",
+      "bytes": 2668,
+      "sha256": "EC03263714CAA5361C4923EFD816EE694E734A67C847856305582C4C32AB3638"
+    },
+    {
+      "file": "src/engine/pkg/tcp/textproto_test.go",
+      "bytes": 507,
+      "sha256": "FB8F914BF53F246621FA65750D164A34FCFCDB04D9695A81BF13FE5560331CAF"
+    },
+    {
+      "file": "src/engine/pkg/tcp/websocket/client.go",
+      "bytes": 2338,
+      "sha256": "86928A2D3F0DAFAFF41930D51BA3B43EC574034AE007273C5664314408F56E54"
+    },
+    {
+      "file": "src/engine/pkg/tcp/websocket/dial.go",
+      "bytes": 1482,
+      "sha256": "57C0BAE9659DD31D6F395E76E8D110114A3714A0860F50B380B220CF982482F7"
+    },
+    {
+      "file": "src/engine/pkg/tutk/codec.go",
+      "bytes": 1263,
+      "sha256": "FD8F4CC7E236D50EA3259C3C4EC9B6425C60B76EE53BCA85E33417C4E23E884A"
+    },
+    {
+      "file": "src/engine/pkg/tutk/conn.go",
+      "bytes": 5148,
+      "sha256": "4BE82C69D9DBFD686DA077962F878EEEEEBAC8D3200A0C19B88B9FADA7E42045"
+    },
+    {
+      "file": "src/engine/pkg/tutk/crypto.go",
+      "bytes": 5531,
+      "sha256": "43C99A8530FA9CE151CCBB5ED5A61E56D23430B74DEFD17583AFD65DF3C08E8B"
+    },
+    {
+      "file": "src/engine/pkg/tutk/crypto_test.go",
+      "bytes": 315,
+      "sha256": "423567CD40ACAAF1E1C14ED7C021AC3D10E1577ACF16740B8586DCFFA4C0860B"
+    },
+    {
+      "file": "src/engine/pkg/tutk/dtls/auth.go",
+      "bytes": 813,
+      "sha256": "05093D09CF90F258BB68B431D4D2BB183B619237AFD6672717813680BF276BEA"
+    },
+    {
+      "file": "src/engine/pkg/tutk/dtls/cipher.go",
+      "bytes": 6103,
+      "sha256": "81BFC7EA1693B65F5661EFF25705515A9E4C62595A431A5CEBB38776632DAEF7"
+    },
+    {
+      "file": "src/engine/pkg/tutk/dtls/conn_dtls.go",
+      "bytes": 24519,
+      "sha256": "4A11A030C68C5F5E7D5AC0FCB9FD4BDD21ACF0D7E7A29A875E207B6B95ED11EC"
+    },
+    {
+      "file": "src/engine/pkg/tutk/dtls/dtls.go",
+      "bytes": 3672,
+      "sha256": "12A3233DF0E5A1CA6CFB784723D2444C9DEA9551CB35B101858473E41A931C32"
+    },
+    {
+      "file": "src/engine/pkg/tutk/frame.go",
+      "bytes": 13452,
+      "sha256": "02994984AEDE8EFB473BE56316913AE68B19CE76C078A8CE38B87F12ACCC3DE5"
+    },
+    {
+      "file": "src/engine/pkg/tutk/helpers.go",
+      "bytes": 1629,
+      "sha256": "2959BB40B474D535B5A99270EB1AA040020A726C6C1196606D39F8DAD6245343"
+    },
+    {
+      "file": "src/engine/pkg/tutk/session0.go",
+      "bytes": 3314,
+      "sha256": "7118C01541DEF01B6FF7C8534AFDB1AC15AED30346EDD8E2C25398C1C9E23161"
+    },
+    {
+      "file": "src/engine/pkg/tutk/session16.go",
+      "bytes": 10511,
+      "sha256": "58F3365D61ED5AB239E77834470A62C04E4965E9BFA7051752BE787275E24DD0"
+    },
+    {
+      "file": "src/engine/pkg/tutk/session25.go",
+      "bytes": 7677,
+      "sha256": "DBF27500EB4EF9EDEEA8BE318B9B0DF9AD8A18FF057BEAFB3923E800E42892A8"
+    },
+    {
+      "file": "src/engine/pkg/tuya/client.go",
+      "bytes": 13378,
+      "sha256": "C84B717909DA3835481E234C2EB129D8BE0BA603B8DF874DA0158BA284E24543"
+    },
+    {
+      "file": "src/engine/pkg/tuya/cloud_api.go",
+      "bytes": 7792,
+      "sha256": "C58BB0EE7C65E4865A764BE4994CA4F68B3E0E857924FB48B715737A6BC4B564"
+    },
+    {
+      "file": "src/engine/pkg/tuya/helper.go",
+      "bytes": 1463,
+      "sha256": "014F6BAA49D3E567CF62D298B78FE96121C69EB867644D97C165EDCA1E6CC9CD"
+    },
+    {
+      "file": "src/engine/pkg/tuya/interface.go",
+      "bytes": 6717,
+      "sha256": "3C4D8DDC7BA61221FA5162DBC3141E48C8C370611D777BCE9A5070B39E69B5CB"
+    },
+    {
+      "file": "src/engine/pkg/tuya/mqtt.go",
+      "bytes": 11760,
+      "sha256": "8052561F9F1E149A9C84469BC68A3CAE7DDF65D27077159B36A1AED2D454FFB1"
+    },
+    {
+      "file": "src/engine/pkg/tuya/smart_api.go",
+      "bytes": 16807,
+      "sha256": "74163519D5D0D9344C3467AE2C99742CDC1233EB029FD93F06128E74BED10E6A"
+    },
+    {
+      "file": "src/engine/pkg/v4l2/device/device.go",
+      "bytes": 5369,
+      "sha256": "9BE74CA3C73DDA8AABC225195A3B1D654D25F114D8AC32047A70330B1823ADE4"
+    },
+    {
+      "file": "src/engine/pkg/v4l2/device/formats.go",
+      "bytes": 1081,
+      "sha256": "A54D949021F8C035042EB53597B58CF2D00465CDCD79B4744FFE6A9C6886FF0B"
+    },
+    {
+      "file": "src/engine/pkg/v4l2/device/videodev2_386.go",
+      "bytes": 4753,
+      "sha256": "F3DE0747664969D301749C27B8C9EC917FCDC5146B966C3ACD2C0FED72720115"
+    },
+    {
+      "file": "src/engine/pkg/v4l2/device/videodev2_arm.go",
+      "bytes": 4753,
+      "sha256": "5732B38B9DEB9765700CE311717FB879F77604DB73332295CC168A359D1F720E"
+    },
+    {
+      "file": "src/engine/pkg/v4l2/device/videodev2_mipsle.go",
+      "bytes": 4753,
+      "sha256": "ADA670F22EBC75F3119454B2F949465DE88801B76547E67B394701F6BA3071BA"
+    },
+    {
+      "file": "src/engine/pkg/v4l2/device/videodev2_x64.go",
+      "bytes": 4780,
+      "sha256": "8673CD87DA27A9FE1C8B8171C28326FD7320B8D6D7D437988E55B7552BADA406"
+    },
+    {
+      "file": "src/engine/pkg/v4l2/producer.go",
+      "bytes": 2892,
+      "sha256": "A13FEE06DEBAFFBC3E6CF8E6E68313C59BD2CA9026D671F7AC230F53B971DED9"
+    },
+    {
+      "file": "src/engine/pkg/wav/backchannel.go",
+      "bytes": 1362,
+      "sha256": "B6A3D9B3BA6B241638E2397B3C61231775A4699C436367455C886458BADB482D"
+    },
+    {
+      "file": "src/engine/pkg/wav/producer.go",
+      "bytes": 1392,
+      "sha256": "0360F02071FEEABFC8D6BAF3093DF4443BADE73F0FFBE92A5F2A7412FB189EAB"
+    },
+    {
+      "file": "src/engine/pkg/wav/wav.go",
+      "bytes": 1964,
+      "sha256": "9F2B08DBCF3ECFF478B5B169974D2BCFBB6E53C587D5FCAC5A3ACDB1A5A25E3D"
+    },
+    {
+      "file": "src/engine/pkg/webrtc/api.go",
+      "bytes": 8136,
+      "sha256": "351494A8F2EB37C01142A943316BF526F04EFD7D38B0F9F4501DEF7A12F4C5FF"
+    },
+    {
+      "file": "src/engine/pkg/webrtc/client.go",
+      "bytes": 3360,
+      "sha256": "A8E735CBB3A17CEB65B019085EB8A507CD726364E90E27AE62B7FF6E506C2BF1"
+    },
+    {
+      "file": "src/engine/pkg/webrtc/client_test.go",
+      "bytes": 2704,
+      "sha256": "3D5B8743B643FF9C4FC69EDDBAF49DB4D64E1E94DF0A25A87CC4E1419FB489BE"
+    },
+    {
+      "file": "src/engine/pkg/webrtc/conn.go",
+      "bytes": 5089,
+      "sha256": "B77421D8B556592A9B951BF77DE6A58F443F8FE182C21A1726AF04904B045846"
+    },
+    {
+      "file": "src/engine/pkg/webrtc/consumer.go",
+      "bytes": 2439,
+      "sha256": "F6BCECB5017A733FD701C6165D2506C2CBCE6FC3EA7C102C54ABEFF9E0CECFC8"
+    },
+    {
+      "file": "src/engine/pkg/webrtc/helpers.go",
+      "bytes": 7650,
+      "sha256": "58F7B0875F5A016714620564F78004967E0FFD3AF89009E2E7A944F1A105C0BB"
+    },
+    {
+      "file": "src/engine/pkg/webrtc/producer.go",
+      "bytes": 1233,
+      "sha256": "C22C024EF8A721E207B0A23624ADDC3148BCA8FB72E03B7FD6AE7B699C82B3B5"
+    },
+    {
+      "file": "src/engine/pkg/webrtc/server.go",
+      "bytes": 2966,
+      "sha256": "984E2CECC59976B7B019FD538D3E8C2267B9344E284F963A47471BDA602209A0"
+    },
+    {
+      "file": "src/engine/pkg/webrtc/track.go",
+      "bytes": 1654,
+      "sha256": "5ACDFD316D81A93180777774D1ABE241C0D6DE6F3A1DAD3AAB3E9CC9E7BF677B"
+    },
+    {
+      "file": "src/engine/pkg/webrtc/webrtc_test.go",
+      "bytes": 2303,
+      "sha256": "956A9C53D4A862997BB798D0AF78DFBBE04313FD06AE3D207C29F4DAA5309EE4"
+    },
+    {
+      "file": "src/engine/pkg/webtorrent/client.go",
+      "bytes": 2043,
+      "sha256": "1328C85ABB49724F582A3FCDB0BEF686B2DF1024D9FFABB367BD8D57DE754CF9"
+    },
+    {
+      "file": "src/engine/pkg/webtorrent/crypto.go",
+      "bytes": 1348,
+      "sha256": "3ED33E147692118841972156DAD5CB0D5455C9F729383D4DE09BFAB76B47A0D5"
+    },
+    {
+      "file": "src/engine/pkg/webtorrent/server.go",
+      "bytes": 4318,
+      "sha256": "69FBD647C38318207D32ECAAD2025C5C2F221D66485E3C57D6FFE1348E4A8BCC"
+    },
+    {
+      "file": "src/engine/pkg/wyoming/api.go",
+      "bytes": 1788,
+      "sha256": "56FFCFF401B45FEC67695444CD489936CB038E171D8F10818A968D400067C794"
+    },
+    {
+      "file": "src/engine/pkg/wyoming/backchannel.go",
+      "bytes": 1291,
+      "sha256": "5967225E406F5B3A8DC6218A4AC4E6C61B7151B08D61BF9775056EF73FBEF853"
+    },
+    {
+      "file": "src/engine/pkg/wyoming/expr.go",
+      "bytes": 3466,
+      "sha256": "03BB48BF284B6D31073F832990FC419CD1033534A7E08C8D68D3BFF1486B16B1"
+    },
+    {
+      "file": "src/engine/pkg/wyoming/mic.go",
+      "bytes": 690,
+      "sha256": "C9513C39DF1500FA72A16361D64A2DC68971839EB02E82450D4BB7D1023503E4"
+    },
+    {
+      "file": "src/engine/pkg/wyoming/producer.go",
+      "bytes": 1020,
+      "sha256": "02267BBAD435B9B53A44E37A3B77CEC1D19607ECC436B6F3762567D93A10CE16"
+    },
+    {
+      "file": "src/engine/pkg/wyoming/satellite.go",
+      "bytes": 5619,
+      "sha256": "F4889D0B77443868D3DC036C59284A781E1A1B1B67683F09799C1BD4C894AB6A"
+    },
+    {
+      "file": "src/engine/pkg/wyoming/snd.go",
+      "bytes": 744,
+      "sha256": "488D74227E178A4E48E00102952236FDB3B21FA9017CCC46B9507DCE3C9A3B4A"
+    },
+    {
+      "file": "src/engine/pkg/wyoming/wakeword.go",
+      "bytes": 2142,
+      "sha256": "B53AC1C0A504F1543ED0B437181994E8E8A799D8967F5AEDFEE2D16F6E9D6EE5"
+    },
+    {
+      "file": "src/engine/pkg/wyoming/wyoming.go",
+      "bytes": 434,
+      "sha256": "FEA1FE027D5DC43D92F07D300954757F96541FEC0325806F1196B37AA32C9755"
+    },
+    {
+      "file": "src/engine/pkg/wyze/backchannel.go",
+      "bytes": 1570,
+      "sha256": "298CF68ED63B4F6265BF7DAB8FBE1460B638CF17026DB6296183645806A3DE96"
+    },
+    {
+      "file": "src/engine/pkg/wyze/client.go",
+      "bytes": 14988,
+      "sha256": "8F50719FF42A84033983FFB4BA6840FF8E0CDECFD7794EBF15F1A6958B9DE924"
+    },
+    {
+      "file": "src/engine/pkg/wyze/cloud.go",
+      "bytes": 8022,
+      "sha256": "47B03678EDB48B3953F9D29D1560DB9670077DCBC2AEDE3BE54EB854AB9500E5"
+    },
+    {
+      "file": "src/engine/pkg/wyze/producer.go",
+      "bytes": 6984,
+      "sha256": "727EB0A1CCF62A16FBE380973841F3EDC2FDEB21CD7B928276A3B023C2F709FE"
+    },
+    {
+      "file": "src/engine/pkg/xiaomi/cloud.go",
+      "bytes": 11950,
+      "sha256": "37E12570615ED249C412254D2C0CF623E10B04C713EE1B077BD929B3885B1385"
+    },
+    {
+      "file": "src/engine/pkg/xiaomi/crypto/crypto.go",
+      "bytes": 1466,
+      "sha256": "C3F17965712B1593DFE08128351F00F9AB72C550F0532D73B0143F25DDDC7FE7"
+    },
+    {
+      "file": "src/engine/pkg/xiaomi/legacy/client.go",
+      "bytes": 4756,
+      "sha256": "82715E2AF7E1970074D428A3ED9716DD3953E6582F6FAD4AED5BB0C4939485F6"
+    },
+    {
+      "file": "src/engine/pkg/xiaomi/legacy/producer.go",
+      "bytes": 4407,
+      "sha256": "4904C5C7954258D27147773789994FEEB0F1E3C29D2CE89DEA49D9EC237BF223"
+    },
+    {
+      "file": "src/engine/pkg/xiaomi/miss/backchannel.go",
+      "bytes": 1780,
+      "sha256": "C8FFBCE0D929D5B5A899788E398DE486764F6363461E9D5882A21F5019345E8F"
+    },
+    {
+      "file": "src/engine/pkg/xiaomi/miss/client.go",
+      "bytes": 7138,
+      "sha256": "FE0619C1A336E60C30C7651FEF9A058A0896540D4CC43C1C7D3FFD30EE02D8C8"
+    },
+    {
+      "file": "src/engine/pkg/xiaomi/miss/cs2/conn.go",
+      "bytes": 10201,
+      "sha256": "063798C98CE7B09EDCB95B57D713C3915FDA45E75A507546E5AFFE75D51AA084"
+    },
+    {
+      "file": "src/engine/pkg/xiaomi/miss/producer.go",
+      "bytes": 4320,
+      "sha256": "98055BA56DE5144C92BEBDC337B159AFBC4CBE355D55A272D8BEB7D777B71700"
+    },
+    {
+      "file": "src/engine/pkg/xiaomi/producer.go",
+      "bytes": 442,
+      "sha256": "DCE94A6D152976FBF9AC67AB30E2A02648BDA33C251B507878FA350CAC0F5923"
+    },
+    {
+      "file": "src/engine/pkg/xnet/net.go",
+      "bytes": 1253,
+      "sha256": "6F7A193AD1188AC988B2732A31E76B6A54C41FBE3252827D1789267128BE6BA2"
+    },
+    {
+      "file": "src/engine/pkg/xnet/tls/tls.go",
+      "bytes": 1693,
+      "sha256": "737611E488D872653C36C02854CD1A4C7AE00D5864D4692BB26BD67A122B9FB6"
+    },
+    {
+      "file": "src/engine/pkg/y4m/consumer.go",
+      "bytes": 1334,
+      "sha256": "22CD9FFCE5EE51B3D04A019222E5CD226C90E06FAD21841EEE248FD2EDD49A2D"
+    },
+    {
+      "file": "src/engine/pkg/y4m/producer.go",
+      "bytes": 1428,
+      "sha256": "1F7CD86A82660D3340EB7EB6A7C5BAC4D598A1122B5B0A6D77F523231CEE713E"
+    },
+    {
+      "file": "src/engine/pkg/y4m/y4m.go",
+      "bytes": 2896,
+      "sha256": "B7780AD3741A877456A1EA4843A89744C23BAF4EE81F3C1E5B11E06E9CC9C28B"
+    },
+    {
+      "file": "src/engine/pkg/yaml/yaml.go",
+      "bytes": 4214,
+      "sha256": "8CA8D2C730B4FF4FF45426DF7010CD9717650BE392F092AAE0B8F407E6E8E9B0"
+    },
+    {
+      "file": "src/engine/pkg/yaml/yaml_test.go",
+      "bytes": 3041,
+      "sha256": "21B60FFD7B395117972FA87C6107FC11F43D49E6C94063835E9CC82A2110B25D"
+    },
+    {
+      "file": "src/engine/pkg/yandex/session.go",
+      "bytes": 4311,
+      "sha256": "023C7AD5B335B7D56CB4D398790E3B7F9D8073203AE51E1D35A2897F89C74D4E"
+    },
+    {
+      "file": "src/engine/www/README.md",
+      "bytes": 3638,
+      "sha256": "B1FB7AC1C980A09E0F9730136C49704A25605332603ECD0A06FAA2EDD058A958"
+    },
+    {
+      "file": "src/engine/www/add.html",
+      "bytes": 21472,
+      "sha256": "8D61AB921B9E67A5DE43562753A41129879EE8751C779129DBE6C5BB112760E3"
+    },
+    {
+      "file": "src/engine/www/config.html",
+      "bytes": 53928,
+      "sha256": "41C30B9175DA33EEBC8678593196978D7C799CD75E6F6419737C271B45DC7C6E"
+    },
+    {
+      "file": "src/engine/www/hls.html",
+      "bytes": 994,
+      "sha256": "71BA609537C673A3644C3A504EBA1D67C53302F95DA9C874D7FFB99DCFD1A7D8"
+    },
+    {
+      "file": "src/engine/www/index.html",
+      "bytes": 5292,
+      "sha256": "5BCC72EA2FC52C3A4372079050170B4BB8A95A924867B92ABA9E0EF378C3CCFF"
+    },
+    {
+      "file": "src/engine/www/links.html",
+      "bytes": 11585,
+      "sha256": "681A423A8C20C701AB1218BA635A234A809B42E8CDACB00B471DED0EC87160BA"
+    },
+    {
+      "file": "src/engine/www/log.html",
+      "bytes": 4176,
+      "sha256": "1F8B10D3BFCB0DE28FC3B18A9D1FB26FBCFD4C3F4DECCDB52BA74418AC2EA4DA"
+    },
+    {
+      "file": "src/engine/www/main.js",
+      "bytes": 2629,
+      "sha256": "5B2C7EBD25AC39FF57A5DFE6D5F4FD70895D81ABE2CB4161AE88BFA4A433E83C"
+    },
+    {
+      "file": "src/engine/www/net.html",
+      "bytes": 2163,
+      "sha256": "80B435D3E0E3B54131BFC6EA90628D67C648D6B9CC401799955AD136B7127365"
+    },
+    {
+      "file": "src/engine/www/schema.json",
+      "bytes": 18662,
+      "sha256": "0EF67145A4EC7D52A2E4CA1F123B01CCE0FC1CDFE73A3F4914B431FBFCFBC328"
+    },
+    {
+      "file": "src/engine/www/static.go",
+      "bytes": 101,
+      "sha256": "E0A4E375683BDBDF8468AF8A6335CD61BED5942525317E2DA13B219DDD87F173"
+    },
+    {
+      "file": "src/engine/www/stream.html",
+      "bytes": 1997,
+      "sha256": "62EF31CCD666A54359690C42CE6E6041E0E8494E844DD4F31793FCAA7746D824"
+    },
+    {
+      "file": "src/engine/www/video-rtc.js",
+      "bytes": 22089,
+      "sha256": "D48CE627BAF7C341A92C0F5844A3C546431F9DB873FF21489671ABA2ECFE64FB"
+    },
+    {
+      "file": "src/engine/www/video-stream.js",
+      "bytes": 2574,
+      "sha256": "86B4B69001242C3C71F9AEDCEABFF06A6BC58155D8A0FE27970834AEFC670B16"
+    },
+    {
+      "file": "src/engine/www/webrtc-sync.html",
+      "bytes": 2087,
+      "sha256": "D338C98DB9D664D95E3B39522F27D5E274A50D222EDD1DCD6872C9DF64C78D16"
+    },
+    {
+      "file": "src/engine/www/webrtc.html",
+      "bytes": 3601,
+      "sha256": "E11437E86A34666C6BAFE72CF20C7B2B21A7C984F53F1F3D4FF38333B803E827"
+    },
+    {
+      "file": "src/linux/PLAYER-ORIGEM.md",
+      "bytes": 1723,
+      "sha256": "935A799A24BAB6A354C2A8281425A1E302BD95ED04490CB7D9F0DAB692DCA63C"
+    },
+    {
+      "file": "src/linux/auth.go",
+      "bytes": 6827,
+      "sha256": "CC78DE0107F2121A92F911E5F3A13CA9716704C5C4D4A715EF6F7E89B2994404"
+    },
+    {
+      "file": "src/linux/control.go",
+      "bytes": 6973,
+      "sha256": "7B2BD18DA1724B0F2019865DCDE0EF7EDEE59FAFA2A528266982C28044D884FC"
+    },
+    {
+      "file": "src/linux/control_dvrip.go",
+      "bytes": 6402,
+      "sha256": "C660807140F459FB60ACD8527E840755445272BB571B8E4C4A070DF159B1BDFC"
+    },
+    {
+      "file": "src/linux/control_test.go",
+      "bytes": 12036,
+      "sha256": "96E4CE76D5FD9825BBE0106E46BC013E40DF014D6D5F6FC3D4760E2A8F53801E"
+    },
+    {
+      "file": "src/linux/envelope.go",
+      "bytes": 1142,
+      "sha256": "705A873E16AA5949098B474079C4D849B73516878FF3657F5602E5B4C9CA353A"
+    },
+    {
+      "file": "src/linux/gateway.go",
+      "bytes": 7745,
+      "sha256": "9C33E96169DB5144C202459F32D45844F6A44DCA37CCF2F68366A4977815CD61"
+    },
+    {
+      "file": "src/linux/go.mod",
+      "bytes": 138,
+      "sha256": "1BE4B37FEED1A044C26C2711DC34FCA0886124133A4DAF622AB331F0EC51E9F9"
+    },
+    {
+      "file": "src/linux/go.sum",
+      "bytes": 12909,
+      "sha256": "52228A5C6A74D4A2F35BBACF87DC7D270ECEF37A83D2D311693B7A5A79024B20"
+    },
+    {
+      "file": "src/linux/main.go",
+      "bytes": 6733,
+      "sha256": "952B3014AC0A57020064229E145A0DDAC8F44D68CD7C05E20CC7345875B0C4EB"
+    },
+    {
+      "file": "src/linux/media.go",
+      "bytes": 6321,
+      "sha256": "5B5BC32BCC1CB2AA9512971A04E426AB2CE2D462FC6D4D5302DF9DF5124CE763"
+    },
+    {
+      "file": "src/linux/media_test.go",
+      "bytes": 1109,
+      "sha256": "63EA81EF762320CB81088F24EDC66F0FF72E0D107B601CB0036BD19673066D38"
+    },
+    {
+      "file": "src/linux/platform_linux.go",
+      "bytes": 4600,
+      "sha256": "0CD297F0D7EBC6B6406F2682458F1FDABEBF2E0334B6ADB8FCA621215F2257A3"
+    },
+    {
+      "file": "src/linux/platform_linux_test.go",
+      "bytes": 6163,
+      "sha256": "B1CA735AA1884423C01B7BDCA3D8B902537A7AF1EBC2C7B49FD8E76F3A9DBA80"
+    },
+    {
+      "file": "src/linux/platform_other.go",
+      "bytes": 634,
+      "sha256": "C1BA085FD4DADB77844D4BCDA04D270DCF6518DB7274A3684393BD7EDE1E4F74"
+    },
+    {
+      "file": "src/linux/platform_windows.go",
+      "bytes": 4828,
+      "sha256": "6314CD6C2090BC132F1013B56809121E4053AF4124DFD1E4867AE39BBA44C87C"
+    },
+    {
+      "file": "src/linux/port_test.go",
+      "bytes": 3407,
+      "sha256": "71A82F791B9A6AC79336A13C98614A5E10E65A9CC8B1CE4B7ED0AA83920F11B7"
+    },
+    {
+      "file": "src/linux/presets.go",
+      "bytes": 6914,
+      "sha256": "466726BB29A411B89CB57CF4B7871439E27891AE7943EF4E1C7927D65A279733"
+    },
+    {
+      "file": "src/linux/presets_test.go",
+      "bytes": 7529,
+      "sha256": "F1D89608EE6A953BC81BA794041AAEF838B4AD957A56F77FF3634F22F5E084E7"
+    },
+    {
+      "file": "src/linux/tls_lan.go",
+      "bytes": 5933,
+      "sha256": "8AC5200F10A8E327B4974D3887A27630F78D0B3A20ED3A022D303F818BF12A9D"
+    },
+    {
+      "file": "src/linux/tls_lan_test.go",
+      "bytes": 2636,
+      "sha256": "D2FC58E13FDB9972B15655FB547725A275BFF370DDB15D351C4EFEC700B6FE76"
+    },
+    {
+      "file": "src/linux/vault.go",
+      "bytes": 7676,
+      "sha256": "144751633036918D2CF3722E8A6BBCF9924FAA8ED6EE8A9CE525DB12CC29D346"
+    },
+    {
+      "file": "src/linux/viewer_test.go",
+      "bytes": 14804,
+      "sha256": "C990E9A00C17FB6EC00AC1BBC2D6668DCD67DBE21558F48D8C28501DD5FF8FCD"
+    },
+    {
+      "file": "src/linux/web/app.js",
+      "bytes": 24489,
+      "sha256": "CB55BAD60EEFFC361BB9E93B5E346B2F25F63EFFC2CB7A6A47B8A8DB687A7B4D"
+    },
+    {
+      "file": "src/linux/web/controls.js",
+      "bytes": 6536,
+      "sha256": "DAEED69AEBA5C6FCCFE373E195F13BF8F6751968E16D904A8F17761D772D471C"
+    },
+    {
+      "file": "src/linux/web/favorites.js",
+      "bytes": 4276,
+      "sha256": "CD34595F1AE2E300A43AD1CEC3B4A767BF47FEFA2E77373188191325C4216BEF"
+    },
+    {
+      "file": "src/linux/web/gestures.js",
+      "bytes": 2687,
+      "sha256": "1E2CB24FEA3282D1A41964EB94762F64DE640A185965C4A8473ECA1FAA01382D"
+    },
+    {
+      "file": "src/linux/web/index.html",
+      "bytes": 3051,
+      "sha256": "61B6779C0B946F5A40EBB9A8BACC09439ADE50F6C57491BF97ECDA0A09766E4A"
+    },
+    {
+      "file": "src/linux/web/layout.js",
+      "bytes": 5120,
+      "sha256": "23F2278A71E532EC586FDB42094A0D7F4DF1AA548406C106041B82B3AD0D1FB9"
+    },
+    {
+      "file": "src/linux/web/microphone-worklet.js",
+      "bytes": 1458,
+      "sha256": "DFCF3E1449F55602AB33CA9DB2DAB2540A2C317DD0F49EF6C2B17D587320264B"
+    },
+    {
+      "file": "src/linux/web/style.css",
+      "bytes": 15273,
+      "sha256": "4C8DEA7AEE4C45E5CBD457E9EAE22612D28CF8B1167F6491862701A237FC504B"
+    },
+    {
+      "file": "src/linux/web/vendor/LICENSE-go2rtc.txt",
+      "bytes": 1068,
+      "sha256": "B0DCF4855AF5A72B4DFBD9117C207B330F4CC35658576A0B5351D6E2BECAC546"
+    },
+    {
+      "file": "src/linux/web/vendor/video-rtc.js",
+      "bytes": 22644,
+      "sha256": "DFB6DBCE993FE1CE2664AEB429F84F58C928C90AEDE8AE9357CB9B972E0276FD"
+    },
+    {
+      "file": "src/windows/PLAYER-ORIGEM.md",
+      "bytes": 1723,
+      "sha256": "935A799A24BAB6A354C2A8281425A1E302BD95ED04490CB7D9F0DAB692DCA63C"
+    },
+    {
+      "file": "src/windows/auth.go",
+      "bytes": 6827,
+      "sha256": "CC78DE0107F2121A92F911E5F3A13CA9716704C5C4D4A715EF6F7E89B2994404"
+    },
+    {
+      "file": "src/windows/control.go",
+      "bytes": 6273,
+      "sha256": "797F1A50DAAC851DD675953349C7AFA1E84EC63165995826B081640FE1CF350E"
+    },
+    {
+      "file": "src/windows/control_dvrip.go",
+      "bytes": 6402,
+      "sha256": "C660807140F459FB60ACD8527E840755445272BB571B8E4C4A070DF159B1BDFC"
+    },
+    {
+      "file": "src/windows/control_test.go",
+      "bytes": 9366,
+      "sha256": "3BB59C554921AD50EDD6DF21092A70D02D5457D407222D97C3EB1E8194B61C48"
+    },
+    {
+      "file": "src/windows/gateway.go",
+      "bytes": 7290,
+      "sha256": "C33442691D2C131A75BB5FDA3FF8C62FC3BB7F0F8F598BEEDFB3A110CCFF545C"
+    },
+    {
+      "file": "src/windows/go.mod",
+      "bytes": 138,
+      "sha256": "1BE4B37FEED1A044C26C2711DC34FCA0886124133A4DAF622AB331F0EC51E9F9"
+    },
+    {
+      "file": "src/windows/go.sum",
+      "bytes": 12909,
+      "sha256": "52228A5C6A74D4A2F35BBACF87DC7D270ECEF37A83D2D311693B7A5A79024B20"
+    },
+    {
+      "file": "src/windows/main.go",
+      "bytes": 5378,
+      "sha256": "29F32992FB0A5DBAC296DB5635D2E609B8919738E14E2CE25B57B7D19976D1D8"
+    },
+    {
+      "file": "src/windows/media.go",
+      "bytes": 6530,
+      "sha256": "91A63B4E360DE995CCBE25C395E71D93AF9515537324EE66658A627ED5D6B0A1"
+    },
+    {
+      "file": "src/windows/media_test.go",
+      "bytes": 1010,
+      "sha256": "53E6EECB793DD12929380D6560E678748044BA0C7B493FECC2B187B566DAE1BD"
+    },
+    {
+      "file": "src/windows/platform_other.go",
+      "bytes": 624,
+      "sha256": "2EA282AEC7F820C58F58CB2829EA396D4B31D58874F997AB7E250B072CEA831A"
+    },
+    {
+      "file": "src/windows/platform_windows.go",
+      "bytes": 2610,
+      "sha256": "C24D0B36BBA6590F81707DF5CCC1B3294168BADEADF8AE8740EE2663137E94FB"
+    },
+    {
+      "file": "src/windows/presets.go",
+      "bytes": 6920,
+      "sha256": "94997A180D8A3220366F98D920DA333F7356DD7E9472D8C20A827614CBB1FB87"
+    },
+    {
+      "file": "src/windows/presets_test.go",
+      "bytes": 7529,
+      "sha256": "F1D89608EE6A953BC81BA794041AAEF838B4AD957A56F77FF3634F22F5E084E7"
+    },
+    {
+      "file": "src/windows/tls_lan.go",
+      "bytes": 5757,
+      "sha256": "F9F7919EE3D98422E66C786ECD1A7D1A34297E96DD3B29E9F29D7271964E8EB6"
+    },
+    {
+      "file": "src/windows/tls_lan_test.go",
+      "bytes": 2681,
+      "sha256": "AF3EEC72E9CB502576E4403401D87A769C3428FA1258B785EE3AE6B3334F6FC1"
+    },
+    {
+      "file": "src/windows/vault.go",
+      "bytes": 8551,
+      "sha256": "9BE9580835B6569E035B098AB96E5195E26131D63CC56567242B59028FB33FC3"
+    },
+    {
+      "file": "src/windows/viewer_test.go",
+      "bytes": 14721,
+      "sha256": "4D8E77A733EEE56BE6218DFE2A4052C48ACDFF36E8B3DA0A0C5128968857830E"
+    },
+    {
+      "file": "src/windows/web/app.js",
+      "bytes": 24489,
+      "sha256": "CB55BAD60EEFFC361BB9E93B5E346B2F25F63EFFC2CB7A6A47B8A8DB687A7B4D"
+    },
+    {
+      "file": "src/windows/web/controls.js",
+      "bytes": 6528,
+      "sha256": "9E89243E3EFA26E3B776C0CD5E9BBDF6246025B6A4560C6D40CC353CFB50BBA3"
+    },
+    {
+      "file": "src/windows/web/favorites.js",
+      "bytes": 4276,
+      "sha256": "CD34595F1AE2E300A43AD1CEC3B4A767BF47FEFA2E77373188191325C4216BEF"
+    },
+    {
+      "file": "src/windows/web/gestures.js",
+      "bytes": 2687,
+      "sha256": "1E2CB24FEA3282D1A41964EB94762F64DE640A185965C4A8473ECA1FAA01382D"
+    },
+    {
+      "file": "src/windows/web/index.html",
+      "bytes": 3051,
+      "sha256": "61B6779C0B946F5A40EBB9A8BACC09439ADE50F6C57491BF97ECDA0A09766E4A"
+    },
+    {
+      "file": "src/windows/web/layout.js",
+      "bytes": 5120,
+      "sha256": "23F2278A71E532EC586FDB42094A0D7F4DF1AA548406C106041B82B3AD0D1FB9"
+    },
+    {
+      "file": "src/windows/web/microphone-worklet.js",
+      "bytes": 1458,
+      "sha256": "DFCF3E1449F55602AB33CA9DB2DAB2540A2C317DD0F49EF6C2B17D587320264B"
+    },
+    {
+      "file": "src/windows/web/style.css",
+      "bytes": 15273,
+      "sha256": "4C8DEA7AEE4C45E5CBD457E9EAE22612D28CF8B1167F6491862701A237FC504B"
+    },
+    {
+      "file": "src/windows/web/vendor/LICENSE-go2rtc.txt",
+      "bytes": 1068,
+      "sha256": "B0DCF4855AF5A72B4DFBD9117C207B330F4CC35658576A0B5351D6E2BECAC546"
+    },
+    {
+      "file": "src/windows/web/vendor/video-rtc.js",
+      "bytes": 22644,
+      "sha256": "DFB6DBCE993FE1CE2664AEB429F84F58C928C90AEDE8AE9357CB9B972E0276FD"
+    },
+    {
+      "file": "tests/archive.cjs",
+      "bytes": 1469,
+      "sha256": "0C16FE2DD6060E5A027458EE514C1D493219D835CE1E931AC2D70DBA08A16AB4"
+    },
+    {
+      "file": "tests/browser-port.cjs",
+      "bytes": 47759,
+      "sha256": "B0B86F9647D7AA909E8B64BA096BFA69C40B56F44B0E44594D5CF89001829E6F"
+    },
+    {
+      "file": "tests/browser-windows.cjs",
+      "bytes": 47618,
+      "sha256": "D6C7E72CB6B269808B6BBC949F57C2E18126C7A2801EC3FB4EA4870B6DC6F1F0"
+    },
+    {
+      "file": "tests/launcher.ps1",
+      "bytes": 1777,
+      "sha256": "16D39BD05AB768ABBBA4671B90800254CA96CAD589B2BF03EC05D2A236A0E0D7"
+    },
+    {
+      "file": "tests/relay.cjs",
+      "bytes": 19838,
+      "sha256": "48635AF38233FF2EB3A84EEE223834D68F07CA7B62995AD198A2A998A56D1AC5"
+    },
+    {
+      "file": "tools/archive.cjs",
+      "bytes": 2999,
+      "sha256": "013CE52BC7F0B6763ED913DF6AC6067F486F97C30B1E742728EB2EDBB0817A58"
+    },
+    {
+      "file": "tools/audit.cjs",
+      "bytes": 3262,
+      "sha256": "D33E9F8447557789FEA09F5277F662703B0FCFE4463DBA35FB224310769E2110"
+    },
+    {
+      "file": "tools/build.cjs",
+      "bytes": 6169,
+      "sha256": "8228BB0B27D779C87773307B247D9B4550136FA031D898FB88A0DAB3C2EDA898"
+    },
+    {
+      "file": "tools/package.cjs",
+      "bytes": 4378,
+      "sha256": "996587BA2A2BC8CEFCFE067DD08B2DA08FA115D3FFF6F5AC47BD9B4B62243DD7"
+    },
+    {
+      "file": "tools/privacy-check.cjs",
+      "bytes": 3402,
+      "sha256": "72C9D25D3553B32E55FC7557A1A5041BCFDFE9EC4718EB4DE169D9728CEE9963"
+    },
+    {
+      "file": "tools/reproduce.cjs",
+      "bytes": 1655,
+      "sha256": "601E6F93C1799B0DB253B1AC09307DFE04A1E9D517209121F240EF2D0D2AB16B"
+    },
+    {
+      "file": "tools/test-engine.cjs",
+      "bytes": 2275,
+      "sha256": "E5DCE83FC01A1D7E2C512D59B6F82AA0ED46B4551D62C8E02CC17EFD8841A1E2"
+    },
+    {
+      "file": "tools/verify.cjs",
+      "bytes": 1910,
+      "sha256": "711E6845BFABDD2E4360A351FB7F0DA8E9D1818AFDD2D176C68A21F7290CCF7C"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "reviewed": "2026-12-03",
+  "policy": "Only the exact reviewed upstream examples; any line change invalidates the exception.",
+  "exceptions": [
+    {
+      "file": "src/engine/internal/dvrip/dvrip.go",
+      "line": 64,
+      "rule": "AUTHENTICATED_URL",
+      "reason": "Upstream discovery builds a template user:pass; no real camera credential.",
+      "lineSHA256": "23a21070df335cb1a0ea04aeb8ce8b51ee166a73adddd96b5451d5161f1e273f"
+    },
+    {
+      "file": "src/engine/pkg/core/core_test.go",
+      "line": 125,
+      "rule": "AUTHENTICATED_URL",
+      "reason": "Upstream StripUserinfo test with literal username/password placeholders.",
+      "lineSHA256": "07f8575120d94394920bf3b834c5e617618537d37f24c4970b97dbd44a4d224c"
+    },
+    {
+      "file": "src/engine/pkg/creds/secrets_test.go",
+      "line": 13,
+      "rule": "AUTHENTICATED_URL",
+      "reason": "Upstream redaction fixture, deliberately fictitious authentication string.",
+      "lineSHA256": "6ed0c3a676926da339e997719b98e105e17939725cd0b4ebb74707d5d0f62620"
+    },
+    {
+      "file": "src/engine/pkg/creds/secrets_test.go",
+      "line": 14,
+      "rule": "AUTHENTICATED_URL",
+      "reason": "Expected redacted output of the same synthetic fixture.",
+      "lineSHA256": "7455463a435e989ca73821807791e94cf217e7627386dc3cec167dccdb4633fa"
+    },
+    {
+      "file": "src/engine/pkg/expr/expr_test.go",
+      "line": 11,
+      "rule": "AUTHENTICATED_URL",
+      "reason": "Upstream expression parsing test with user:pass placeholders.",
+      "lineSHA256": "61e7f16f0884fe3cfd1bbd57a335ebf09bb6d3e6e79aae9dfb51f4b74b22d09c"
+    },
+    {
+      "file": "src/engine/www/schema.json",
+      "line": 36,
+      "rule": "AUTHENTICATED_URL",
+      "reason": "Upstream JSON schema examples use username/password placeholders.",
+      "lineSHA256": "0309caab18f4d1fac3547c3986f501341fb0a2aa65a26c8fad9a0bd3a6be3918"
+    },
+    {
+      "file": "src/engine/www/schema.json",
+      "line": 37,
+      "rule": "AUTHENTICATED_URL",
+      "reason": "Upstream JSON schema examples use username/password placeholders.",
+      "lineSHA256": "e5be189d9fbf5fad08114310e96919c25d7275f48ce8b286d4c5ae9de0db12bb"
+    },
+    {
+      "file": "src/engine/www/schema.json",
+      "line": 38,
+      "rule": "AUTHENTICATED_URL",
+      "reason": "Upstream JSON schema examples use username/password placeholders.",
+      "lineSHA256": "d2bd92d6ab9aa0e925bc5408f55f3b8effd58abe0877dbf5b12a2c61de807f3a"
+    },
+    {
+      "file": "src/engine/www/schema.json",
+      "line": 41,
+      "rule": "AUTHENTICATED_URL",
+      "reason": "Upstream JSON schema examples use username/password placeholders.",
+      "lineSHA256": "67b7b838ced0c4318723ec8e13a86ff7425c2b1600410c4f89f2e11db17477fd"
+    },
+    {
+      "file": "src/engine/www/schema.json",
+      "line": 111,
+      "rule": "PRIVATE_KEY",
+      "reason": "Schema example contains only the PEM opening marker, not a key body.",
+      "lineSHA256": "910cab1ada7b0bdf7e70d26d9bc64ea6b87288bc1e7bae4b989c076972d35b23"
+    },
+    {
+      "file": "platform/armbian/test_local.py",
+      "line": 55,
+      "rule": "LITERAL_SECRET",
+      "reason": "Deliberately invalid synthetic password in a test asserting that public inventories reject secrets.",
+      "lineSHA256": "2b209a2e4b868bb0710a939c840bc375d0b228f039d55dd1c393df3ed2fba30e"
+    },
+    {
+      "file": "src/engine/pkg/tapo/client.go",
+      "line": 147,
+      "rule": "LITERAL_SECRET",
+      "reason": "Public upstream Tapo protocol constant for a named protocol exchange, unrelated to installation credentials. Retained for source/hash fidelity.",
+      "lineSHA256": "34694879973e6b51ea0d95911cab5437ae18d050fb1dd4238fad0797eac9dfa0"
+    },
+    {
+      "file": "src/linux/viewer_test.go",
+      "line": 356,
+      "rule": "LITERAL_SECRET",
+      "reason": "Synthetic source-URI escaping fixture with punctuation; no real account.",
+      "lineSHA256": "faca42bf1c31939d17af92917b9695453542a053d2486593e8a17eae3252ec71"
+    },
+    {
+      "file": "src/windows/viewer_test.go",
+      "line": 355,
+      "rule": "LITERAL_SECRET",
+      "reason": "Synthetic source-URI escaping fixture with punctuation; no real account.",
+      "lineSHA256": "faca42bf1c31939d17af92917b9695453542a053d2486593e8a17eae3252ec71"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+[Unit]
+Requires=${unit_base}-protecao.service
+After=${unit_base}-protecao.service
+Description=Sentinella RTC - visualizacao LAN separada do NVR
+Wants=network-online.target
+After=network-online.target
+ConditionPathExists=${state}/vault.enc
+StartLimitIntervalSec=300
+StartLimitBurst=3
+
+[Service]
+Type=exec
+User=${viewer_user}
+Group=${viewer_user}
+WorkingDirectory=${state}
+StateDirectoryMode=0700
+RuntimeDirectory=${unit_base}
+RuntimeDirectoryMode=0700
+UMask=0077
+LoadCredentialEncrypted=sentinella.key:${credential}
+ExecStart=/usr/bin/python3 ${helpers}/executar-com-credencial.py --runtime-dir /run/${unit_base} -- ${prefix}/current/sentinella-rtc serve --data-dir ${state} --listen ${listen} --media-port ${media_port} --go2rtc ${prefix}/current/go2rtc-viewer-armv7 --main-source nvr-rtsp --lan-cidr ${lan_cidr}
+Restart=on-failure
+RestartSec=10
+TimeoutStartSec=30
+TimeoutStopSec=15
+KillMode=control-group
+OOMPolicy=stop
+MemoryAccounting=yes
+CPUWeight=20
+CPUQuota=${cpu_quota}%
+MemoryHigh=${memory_high_mib}M
+MemoryMax=${memory_max_mib}M
+TasksMax=96
+LimitCORE=0
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+AmbientCapabilities=
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=${state} /run/${unit_base}
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes
+RestrictRealtime=yes
+RestrictNamespaces=yes
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6 AF_NETLINK
+LockPersonality=yes
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

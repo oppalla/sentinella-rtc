@@ -1,0 +1,2 @@
+# Preserve exact source bytes for reproducible embedded assets across hosts.
+* -text

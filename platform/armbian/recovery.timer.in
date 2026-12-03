@@ -1,0 +1,11 @@
+[Unit]
+Description=Tentativa periodica protegida de recuperar Sentinella
+
+[Timer]
+OnBootSec=3min
+OnUnitInactiveSec=2min
+AccuracySec=10s
+Unit=${unit_base}-recuperacao.service
+
+[Install]
+WantedBy=timers.target

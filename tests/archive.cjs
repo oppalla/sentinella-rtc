@@ -1,0 +1,13 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),cp=require('node:child_process');
+const {zip,unzip}=require('../tools/archive.cjs');
+const dir=path.resolve(__dirname,'../out/test-output/archive');fs.mkdirSync(dir,{recursive:true});
+const file=path.join(dir,'synthetic.zip'),data=Buffer.from('synthetic archive fixture'),sha=b=>crypto.createHash('sha256').update(b).digest('hex').toUpperCase();
+const m=Buffer.from(JSON.stringify({platform:'synthetic-test',credentialsIncluded:false,files:[{file:'sample.txt',bytes:data.length,sha256:sha(data)}]}));
+const entries=[{name:'sample.txt',data},{name:'MANIFEST.json',data:m},{name:'SHA256SUMS',data:Buffer.from(sha(data)+'  sample.txt\n'+sha(m)+'  MANIFEST.json\n')}];
+zip(entries,file);assert.equal(unzip(file).length,3);
+const verify=f=>cp.spawnSync(process.execPath,[path.join(__dirname,'../tools/verify.cjs'),f],{windowsHide:true,encoding:'utf8'});
+assert.equal(verify(file).status,0);
+zip([...entries,{name:'unexpected.txt',data}],path.join(dir,'extra.zip'));assert.notEqual(verify(path.join(dir,'extra.zip')).status,0);
+zip(entries.map(e=>e.name==='sample.txt'?{...e,data:Buffer.from('tampered')}:e),path.join(dir,'tampered.zip'));assert.notEqual(verify(path.join(dir,'tampered.zip')).status,0);
+assert.throws(()=>zip([{name:'../escape.txt',data}],path.join(dir,'escape.zip')));
+console.log(JSON.stringify({result:'ARCHIVE_TESTS_OK',checks:5}));

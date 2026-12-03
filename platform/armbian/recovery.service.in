@@ -1,0 +1,14 @@
+[Unit]
+Description=Recuperacao protegida do Sentinella
+After=network-online.target ${nvr_unit}
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 ${helpers}/recuperar-automatico.py
+TimeoutStartSec=360
+Nice=10
+NoNewPrivileges=yes
+ProtectHome=yes
+ProtectSystem=strict
+PrivateTmp=yes
+LimitCORE=0

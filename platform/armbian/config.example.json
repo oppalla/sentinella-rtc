@@ -1,0 +1,27 @@
+{
+  "unit_base": "sentinella-portable",
+  "prefix": "/opt/sentinella-portable",
+  "helpers": "/usr/local/libexec/sentinella-portable",
+  "state": "/var/lib/sentinella-portable",
+  "guard_state": "/var/lib/sentinella-portable-protecao",
+  "credential": "/etc/credstore.encrypted/sentinella-portable.key",
+  "viewer_user": "sentinella-portable",
+  "nvr_user": "recorder",
+  "nvr_unit": "recorder.service",
+  "nvr_state": "/var/lib/recorder/estado.json",
+  "nvr_heartbeat": "/var/lib/recorder/progresso.json",
+  "listen": "192.0.2.10:8444",
+  "media_port": 8558,
+  "lan_cidr": "192.0.2.0/24",
+  "thermal_path": "/sys/class/thermal/thermal_zone0/temp",
+  "cpu_quota": 125,
+  "memory_high_mib": 192,
+  "memory_max_mib": 256,
+  "cameras": [
+    {"id": "CAM01", "name": "Camera 1", "host": "192.0.2.21", "port": 34567, "prelogin": false},
+    {"id": "CAM02", "name": "Camera 2", "host": "192.0.2.22", "port": 34567, "prelogin": false},
+    {"id": "CAM03", "name": "Camera 3", "host": "192.0.2.23", "port": 34567, "prelogin": false},
+    {"id": "CAM04", "name": "Camera 4", "host": "192.0.2.24", "port": 34567, "prelogin": true},
+    {"id": "CAM05", "name": "Camera 5", "host": "192.0.2.25", "port": 34567, "prelogin": true}
+  ]
+}

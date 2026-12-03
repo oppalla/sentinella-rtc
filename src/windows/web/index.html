@@ -1,0 +1,44 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="color-scheme" content="dark">
+ <title>SENTINELLA RTC</title>
+ <link rel="stylesheet" href="/style.css">
+ <script type="module" src="/app.js"></script>
+</head>
+<body>
+ <main id="login-view" class="login-page">
+  <section class="login-card" aria-labelledby="login-title">
+   <p class="eyebrow">SENTINELLA RTC <span class="version">v0.6.3</span></p>
+   <h1 id="login-title"><span aria-hidden="true">&gt;_</span> autenticação por credencial</h1>
+   <form id="login-form" method="post" action="/api/login">
+    <label for="password">senha_</label>
+    <div class="password-field"><input id="password" name="password" type="password" autocomplete="current-password" maxlength="1024" required autofocus><button id="show-password" type="button" aria-label="Mostrar senha">Mostrar</button></div>
+    <p id="login-error" class="form-error" role="alert"></p>
+    <button id="login-submit" type="submit" class="primary-button" disabled>[ entrar ] <span aria-hidden="true">↵</span></button>
+   </form>
+   <p class="login-note"><span class="tiny-dot"></span> conexão local / autenticada</p>
+  </section>
+  <footer class="login-footer">VMS / SENTINELLA RTC 0.6.3</footer>
+ </main>
+ <div id="viewer-view" hidden>
+  <main id="camera-grid" aria-label="Câmeras ao vivo; role para ver mais"><div id="camera-stage"></div></main>
+  <footer id="controls" aria-label="Controles das cameras">
+   <select id="target" aria-label="Camera controlada"><option value="all">Todas</option></select>
+   <button id="all-light" aria-pressed="true">Leve</button><button id="all-main" aria-pressed="false">Principal</button>
+   <span class="separator"></span>
+   <select id="layout-preset" aria-label="Layout"><option value="mosaic">Mosaico</option><option value="columns">Colunas</option><option value="row">Em linha</option><option value="spotlight">Destaque</option></select>
+   <button id="save-layout" title="Salvar este layout no navegador">Salvar layout</button>
+   <button id="delete-layout" title="Excluir layout salvo" disabled>Excluir</button>
+   <button id="reset-layout" title="Encaixar novamente">Encaixar</button>
+   <span id="live-summary" role="status"></span>
+   <span class="bar-end"><span class="brand-label">SENTINELLA RTC</span><span class="bar-version">0.6.3</span><a href="/certificado.crt" title="Certificado publico para dispositivos da rede">Certificado</a><button id="logout">Sair</button></span>
+  </footer>
+ </div>
+ <dialog id="save-dialog"><form id="save-form"><label for="layout-name">Nome do layout</label><input id="layout-name" maxlength="48" autocomplete="off" required><p>Salvo somente neste navegador e neste endereço do viewer.</p><div><button id="cancel-save" type="button">Cancelar</button><button type="submit">Salvar</button></div></form></dialog>
+ <div id="toast" role="status" class="toast" hidden></div>
+ <div id="announcer" class="sr-only" aria-live="polite"></div>
+</body>
+</html>
