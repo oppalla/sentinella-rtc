@@ -2,6 +2,8 @@
 
 O objetivo é verificar que código, exemplos, metadados e histórico não revelem credenciais, rede, identidade de dispositivos ou dados de uma instalação pessoal. A revisão não exige instalar o software em outro destino.
 
+A revisão inicial foi concluída em 2026-12-03. O [resumo sanitizado](PRIVACY-REVIEW.md) registra a referência revisada, a cobertura e os limites. Este documento mantém o procedimento para futuras revisões; a conclusão inicial não se estende automaticamente a novos commits.
+
 ## Escopo
 
 1. Revisar todos os arquivos rastreados, branches, tags, blobs e commits enviados ao GitHub. Conferir autores/committers, e-mails, URLs e mensagens de commit, não apenas a árvore atual.

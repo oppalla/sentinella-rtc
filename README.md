@@ -2,7 +2,7 @@
 
 Viewer de câmeras Xiongmai/DVRIP para Windows x64 e Linux ARMv7, com vídeo e áudio originais, sem transcodificação. O servidor repassa os streams; o navegador decodifica e apresenta o mosaico.
 
-**Candidato privado para auditoria independente.** Nenhuma publicação pública ou instalação em outro dispositivo é necessária para revisar este repositório. A visibilidade deve continuar privada até decisão explícita do proprietário após a auditoria descrita em [docs/PRIVACY-AUDIT.md](docs/PRIVACY-AUDIT.md).
+**Revisão independente de privacidade concluída.** Nenhum dado de uma instalação pessoal foi confirmado no escopo revisado. Consulte o [resumo da revisão e seus limites](docs/PRIVACY-REVIEW.md). O repositório permanece privado até autorização explícita do proprietário para publicação; a revisão não certifica a segurança completa do software nem a compatibilidade com todos os dispositivos.
 
 ## Recursos
 
@@ -39,7 +39,7 @@ node tools/audit.cjs
 node tools/privacy-check.cjs
 ```
 
-A auditoria automática é heurística. O próximo agente deve revisar os arquivos, as exceções e todo o histórico Git, conforme [AUDITOR-PROMPT.md](docs/AUDITOR-PROMPT.md). Não envie perfis de navegador, imagens, vídeos, capturas, estado privado, logs de execução ou configuração real em issues, commits ou artefatos.
+A auditoria automática é heurística e complementa a revisão dos arquivos, das exceções e de todo o histórico Git. O procedimento para repetir a revisão está em [AUDITOR-PROMPT.md](docs/AUDITOR-PROMPT.md) e o resultado inicial em [PRIVACY-REVIEW.md](docs/PRIVACY-REVIEW.md). Alterações posteriores precisam de nova verificação. Não envie perfis de navegador, imagens, vídeos, capturas, estado privado, logs de execução ou configuração real em issues, commits ou artefatos.
 
 O nome SENTINELLA RTC e os identificadores genéricos do software são mantidos. Domínios pessoais, apelidos reais de câmeras, procedência de instalações e medições operacionais não fazem parte desta árvore. Licenças e atribuições dos autores upstream são preservadas em LICENSE e licenses.
 
