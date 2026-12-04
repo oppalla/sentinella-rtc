@@ -35,7 +35,7 @@ python3 gerenciar.py render --config config.local.json --output unidades-revisao
 sudo python3 gerenciar.py install --config config.local.json \
   --gateway binaries/sentinella-rtc --gateway-sha256 HASH_DO_MANIFESTO \
   --engine binaries/go2rtc-viewer-armv7 --engine-sha256 HASH_DO_MANIFESTO \
-  --release 0.6.3-audit.1
+  --release 0.6.3
 sudo python3 gerenciar.py setup --config config.local.json
 sudo python3 gerenciar.py start --config config.local.json
 ```

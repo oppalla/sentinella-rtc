@@ -35,4 +35,4 @@ No checkpoint remoto, o repositório era privado, com somente o proprietário co
 
 O procedimento está em [PRIVACY-AUDIT.md](PRIVACY-AUDIT.md) e [AUDITOR-PROMPT.md](AUDITOR-PROMPT.md). Antes de publicar uma nova revisão, conferir o diff e o histórico, repetir os verificadores e revisar novas superfícies remotas. Termos privados de comparação e relatórios operacionais detalhados devem permanecer fora do repositório.
 
-A conclusão da revisão não autoriza publicação automática. A visibilidade permanece privada até instrução explícita do proprietário.
+A conclusão da revisão não autoriza publicação automática. Após a revisão, o proprietário autorizou tornar públicos os fontes e a release 0.6.3. Pacotes devem derivar desta árvore de fontes, passar pela conferência de integridade e por revisão de dados pessoais também em binários e metadados. Essa autorização não inclui acesso a uma instalação ou publicação de dados operacionais.

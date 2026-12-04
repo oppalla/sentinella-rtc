@@ -2,7 +2,7 @@
 
 Viewer de câmeras Xiongmai/DVRIP para Windows x64 e Linux ARMv7, com vídeo e áudio originais, sem transcodificação. O servidor repassa os streams; o navegador decodifica e apresenta o mosaico.
 
-**Revisão independente de privacidade concluída.** Nenhum dado de uma instalação pessoal foi confirmado no escopo revisado. Consulte o [resumo da revisão e seus limites](docs/PRIVACY-REVIEW.md). O repositório permanece privado até autorização explícita do proprietário para publicação; a revisão não certifica a segurança completa do software nem a compatibilidade com todos os dispositivos.
+**Versão 0.6.3.** Fontes e pacotes para Windows x64 e Linux ARMv7 estão em [Releases](https://github.com/oppalla/sentinella-rtc/releases/tag/v0.6.3). A publicação foi autorizada após revisão de privacidade; nenhum dado de uma instalação pessoal foi confirmado no escopo revisado. Consulte o [resumo e seus limites](docs/PRIVACY-REVIEW.md). A revisão não certifica a segurança completa do software nem a compatibilidade com todos os dispositivos.
 
 ## Recursos
 

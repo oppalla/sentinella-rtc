@@ -20,7 +20,9 @@ function run(argv,cwd=root,over={}){const p=cp.spawnSync(go,argv,{cwd,env:{...en
 const version=run(['version']).trim();if(!/^go version go1\.27\.2 /.test(version))throw Error('Pinned toolchain go1.27.2 required');
 const sha=file=>crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex').toUpperCase();
 const expected=JSON.parse(fs.readFileSync(path.join(root,'references.json'),'utf8'));
-const report={distribution:'0.6.3-audit.1',toolchain:'go1.27.2',offline,artifacts:[],tests:[]};
+const distribution=JSON.parse(fs.readFileSync(path.join(root,'docs/VALIDATION.json'),'utf8')).distribution;
+if(!/^\d+\.\d+\.\d+(?:-[A-Za-z0-9.]+)?$/.test(distribution))throw Error('Invalid distribution version');
+const report={distribution,toolchain:'go1.27.2',offline,artifacts:[],tests:[]};
 function artifact(file,target,kind){const h=sha(file),reference=expected[target]?.[kind];if(reference&&h!==reference)throw Error('Reference hash mismatch: '+target+'/'+kind);report.artifacts.push({file:path.relative(out,file).split(path.sep).join('/'),sha256:h,bytes:fs.statSync(file).size,referenceMatches:reference?true:null});}
 function build(target){
  const win=target!=='linux-armv7',dir=path.join(out,target),bin=win?path.join(dir,'bin'):dir;fs.mkdirSync(bin,{recursive:true});

@@ -2,7 +2,7 @@
 
 Este repositório contém somente fontes e exemplos genéricos. Leia README.md, docs/BUILD.md e docs/PRIVACY-AUDIT.md. Não pressupõe acesso a dispositivos, contas, chats históricos ou diretórios de uma instalação existente.
 
-- A visibilidade deve permanecer privada. Nenhuma revisão, teste ou merge autoriza torná-lo público; somente instrução explícita do proprietário permite isso.
+- O proprietário autorizou tornar públicos os fontes e a release 0.6.3 após revisão de privacidade. Isso não autoriza dados operacionais, acesso a dispositivos ou deploy. Novas publicações exigem escopo autorizado e verificações pertinentes; revisão, teste ou merge não dão autorização por si.
 - Para a auditoria, não é necessário instalar nada em outro dispositivo. Trabalhe com fontes, metadados Git e fixtures locais.
 - Nunca use câmeras, logins, cofres, certificados ou capturas reais nos testes. Não inclua descobertas sensíveis em issues; registre apenas arquivo/linha, categoria e gravidade.
 - src/windows e src/linux são árvores de plataforma separadas. src/engine mantém o motor adaptado e sua atribuição upstream. Não substituir motores de gravadores externos.
